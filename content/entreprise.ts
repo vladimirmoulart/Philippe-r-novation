@@ -43,10 +43,15 @@ export const entreprise = {
   } satisfies Record<string, Telephone>,
   email: "contact@toiture-drome-gard-vaucluse.fr",
   horaires: [
-    { jours: "Du lundi au samedi", heures: "8h00–19h45" },
-    { jours: "Dimanche", heures: "Urgences uniquement" },
+    { jours: "Lundi", heures: "08H00 - 19H45" },
+    { jours: "Mardi", heures: "08H00 - 19H45" },
+    { jours: "Mercredi", heures: "08H00 - 19H45" },
+    { jours: "Jeudi", heures: "08H00 - 19H45" },
+    { jours: "Vendredi", heures: "08H00 - 19H45" },
+    { jours: "Samedi", heures: "08H00 - 19H45" },
+    { jours: "Dimanche", heures: "Urgence seulement" },
   ] satisfies Horaire[],
-  zone: "[À FOURNIR : rayon ou liste réaliste des communes desservies]",
+  zone: "Drôme, Gard, Vaucluse, Ardèche et Bouches-du-Rhône, selon les communes indiquées sur le site",
   assuranceDecennale: {
     assureur: "Axeria IARD",
     siege: "129 avenue Félix-Faure, 69003 Lyon",

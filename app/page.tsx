@@ -4,6 +4,7 @@ import { entreprise } from "@/content/entreprise";
 import { realisations } from "@/content/realisations";
 import { getServicesParUnivers, universServices } from "@/content/services";
 import { BlocAppel } from "@/components/blocs/bloc-appel";
+import { CarteZoneIntervention } from "@/components/cartographie/carte-zone-intervention";
 import { LienTelephone } from "@/components/liens/lien-telephone";
 import { LienDevis } from "@/components/liens/lien-devis";
 import { Carte } from "@/components/ui/carte";
@@ -12,6 +13,11 @@ import { Section } from "@/components/ui/section";
 export default function Accueil() {
   const selectionRealisations = realisations.slice(0, 3);
   const emplacementsVides = Array.from({ length: 3 - selectionRealisations.length });
+  const universAccueil = universServices.filter((univers) => univers.slug !== "peinture");
+  const horairesAccueil = [
+    { jours: "Du lundi au samedi", heures: entreprise.horaires[0].heures },
+    entreprise.horaires[6],
+  ];
 
   return (
     <>
@@ -44,7 +50,7 @@ export default function Accueil() {
             <p className="mb-5 font-display text-2xl font-extrabold">Un contact direct, sans intermédiaire.</p>
             <LienTelephone e164={entreprise.telephones.urgence.e164} contexte="carte_hero" className="mb-7 block font-display text-2xl font-extrabold text-ink-inverse underline decoration-brand decoration-2 underline-offset-8">{entreprise.telephones.urgence.display}</LienTelephone>
             <div className="grid gap-3 border-t border-ink-inverse/15 pt-5 text-sm text-ink-inverse/75">
-              {entreprise.horaires.map((horaire) => (
+              {horairesAccueil.map((horaire) => (
                 <div key={horaire.jours} className="flex items-start justify-between gap-4">
                   <span>{horaire.jours}</span><strong className="text-right text-ink-inverse">{horaire.heures}</strong>
                 </div>
@@ -57,11 +63,14 @@ export default function Accueil() {
       <section className="border-b border-border bg-surface px-4 sm:px-6 lg:px-8" aria-label="Repères sur Philippe Rénovation">
         <div className="mx-auto grid max-w-content divide-y divide-border sm:grid-cols-2 sm:divide-x sm:divide-y-0 lg:grid-cols-4">
           <div className="flex flex-col items-center justify-center px-6 py-7 text-center">
-            <p className="font-display text-3xl font-extrabold text-brand">5/5</p>
+            <div className="flex items-center gap-3">
+              <Image src="/images/logo/logo-google.svg" alt="Google" width={34} height={34} />
+              <p className="font-display text-3xl font-extrabold text-brand">5/5</p>
+            </div>
             <div className="mt-1 flex gap-1 text-xl leading-none text-rating" aria-hidden="true">
               <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
             </div>
-            <span className="sr-only">Note de cinq étoiles sur cinq</span>
+            <p className="mt-2 text-xs text-ink-muted">Note de cinq étoiles sur cinq</p>
             <p className="mt-1 text-sm font-bold text-ink-muted">avis clients</p>
           </div>
           <div className="flex flex-col items-center justify-center px-6 py-7 text-center">
@@ -69,12 +78,12 @@ export default function Accueil() {
             <p className="mt-1 text-sm font-bold text-ink-muted">urgences fuite de toiture</p>
           </div>
           <div className="flex flex-col items-center justify-center px-6 py-7 text-center">
-            <p className="font-display text-3xl font-extrabold text-brand">4 domaines</p>
-            <p className="mt-1 text-sm font-bold text-ink-muted">toiture, zinguerie, façade, peinture</p>
+            <p className="font-display text-3xl font-extrabold text-brand">3 domaines</p>
+            <p className="mt-1 text-sm font-bold text-ink-muted">toiture, zinguerie et façade</p>
           </div>
           <div className="flex flex-col items-center justify-center px-6 py-7 text-center">
-            <p className="font-display text-3xl font-extrabold text-brand">3 départements</p>
-            <p className="mt-1 text-sm font-bold text-ink-muted">Drôme, Gard et Vaucluse</p>
+            <p className="font-display text-3xl font-extrabold text-brand">5 départements</p>
+            <p className="mt-1 text-sm font-bold text-ink-muted">Drôme, Gard, Vaucluse, Ardèche et Bouches-du-Rhône</p>
           </div>
         </div>
       </section>
@@ -84,12 +93,12 @@ export default function Accueil() {
           <div className="max-w-2xl">
             <p className="mb-3 text-sm font-extrabold text-brand">Nos services</p>
             <h2 className="mb-4 tracking-[-0.025em]">Une réponse adaptée à chaque partie du bâtiment</h2>
-            <p className="text-lg text-ink-muted">Quatre pages thématiques rassemblent les métiers de Philippe Rénovation.</p>
+            <p className="text-lg text-ink-muted">Trois thèmes principaux présentent les métiers de Philippe Rénovation.</p>
           </div>
           <Link href="/services" className="inline-flex min-h-11 items-center self-start font-bold text-brand underline-offset-4 hover:underline">Voir tous les services</Link>
         </div>
-        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-          {universServices.map((univers, index) => (
+        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          {universAccueil.map((univers, index) => (
             <Carte key={univers.slug} className="group flex min-h-72 flex-col overflow-hidden">
               <div className="mb-8 flex items-center justify-between">
                 <span className="grid h-11 w-11 place-items-center rounded-full bg-brand-subtle font-display text-sm font-extrabold text-brand">{String(index + 1).padStart(2, "0")}</span>
@@ -145,6 +154,7 @@ export default function Accueil() {
         </div>
       </Section>
       <BlocAppel />
+      <CarteZoneIntervention />
     </>
   );
 }

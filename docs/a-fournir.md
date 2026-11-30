@@ -13,8 +13,6 @@
 
 ## Zone et contenus
 
-- `[À FOURNIR : confirmation des horaires lundi–samedi 8h00–19h45 et dimanche urgences uniquement]`.
-- `[À FOURNIR : rayon ou liste réaliste des communes desservies]`.
 - `[À FOURNIR : quartiers, contraintes locales et types de toitures réellement rencontrés dans chaque ville]`.
 - `[À FOURNIR : réalisations par ville avec type de travaux et autorisation de publication]`.
 - `[À FOURNIR : fourchettes de prix par service et facteurs de variation]`.

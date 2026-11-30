@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { entreprise } from "@/content/entreprise";
-import { villes } from "@/content/villes";
+import { communesDesservies } from "@/content/communes-desservies";
 import { LienEmail } from "@/components/liens/lien-email";
 import { LienTelephone } from "@/components/liens/lien-telephone";
 
@@ -15,6 +15,7 @@ export function Footer() {
             {entreprise.adresse.voie}<br />{entreprise.adresse.codePostal} {entreprise.adresse.ville}
           </address>
           <div className="mt-6">
+            <p className="mb-3 font-display text-lg font-bold">Nos horaires</p>
             <dl className="grid gap-2 text-ink-inverse/85">
               {entreprise.horaires.map((horaire) => (
                 <div key={horaire.jours}>
@@ -54,7 +55,9 @@ export function Footer() {
       <div className="border-t border-ink-inverse/20">
         <div className="mx-auto max-w-content px-4 py-8 sm:px-6 lg:px-8">
           <p className="mb-4 font-bold">Communes desservies</p>
-          <p className="text-sm leading-7 text-ink-inverse/80">{villes.map((ville) => ville.nom).join(" · ")}</p>
+          <ul className="columns-2 gap-x-8 text-sm leading-7 text-ink-inverse/80 sm:columns-3 lg:columns-5">
+            {communesDesservies.map((commune) => <li key={commune} className="break-inside-avoid">{commune}</li>)}
+          </ul>
           <div className="mt-6 flex flex-col gap-2 text-sm text-ink-inverse/70 sm:flex-row sm:items-center sm:justify-between">
             <p>© {annee} {entreprise.nom}. Tous droits réservés.</p>
             <p>
