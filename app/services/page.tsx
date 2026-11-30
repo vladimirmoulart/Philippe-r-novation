@@ -5,7 +5,7 @@ import { FilAriane } from "@/components/navigation/fil-ariane";
 import { Section } from "@/components/ui/section";
 import { Carte } from "@/components/ui/carte";
 
-export const metadata: Metadata = { title: "Services", description: "Découvrez les services de toiture, gouttière, zinguerie, façade et peinture proposés par Philippe Rénovation." };
+export const metadata: Metadata = { title: "Services", description: "Découvrez les services de toiture, gouttière, zinguerie et façade proposés par Philippe Rénovation." };
 
 export default function Services() {
   return (
@@ -13,7 +13,7 @@ export default function Services() {
       <FilAriane elements={[{ label: "Services" }]} />
       <div className="mb-12 mt-10 max-w-3xl">
         <h1 className="mb-5">Nos services</h1>
-        <p className="text-lg text-ink-muted">Quatre thèmes rassemblent l’ensemble des métiers de Philippe Rénovation.</p>
+        <p className="text-lg text-ink-muted">Trois thèmes rassemblent les métiers présentés par Philippe Rénovation.</p>
       </div>
       <div className="grid gap-5 sm:grid-cols-2">
         {universServices.map((univers, index) => (

@@ -2,7 +2,6 @@ export const universServices = [
   { slug: "toiture", titre: "Toiture", resume: "Pose, rénovation, entretien et réparation de la couverture." },
   { slug: "gouttiere-zinguerie", titre: "Gouttière et zinguerie", resume: "Évacuation des eaux pluviales et finitions métalliques de toiture." },
   { slug: "facade", titre: "Façade", resume: "Ravalement, nettoyage et protection des façades." },
-  { slug: "peinture", titre: "Peinture", resume: "Préparation et peinture des supports intérieurs et extérieurs." },
 ] as const;
 
 export type UniversService = (typeof universServices)[number]["slug"];
@@ -127,30 +126,6 @@ export const services: readonly Service[] = [
       alt: "Nettoyage partiel d’une façade présentant des traces sombres",
       largeur: 720,
       hauteur: 521,
-    },
-  },
-  {
-    slug: "peinture-interieure",
-    titre: "Peinture intérieure",
-    resume: "Préparation des supports et travaux de peinture dans les pièces intérieures.",
-    univers: "peinture",
-    image: {
-      src: "/images/services/peinture/peinture-murs-interieur-maison.webp",
-      alt: "Pièce intérieure après mise en peinture des murs",
-      largeur: 1266,
-      hauteur: 702,
-    },
-  },
-  {
-    slug: "peinture-exterieure",
-    titre: "Peinture extérieure",
-    resume: "Préparation et peinture des boiseries et ferronneries extérieures.",
-    univers: "peinture",
-    image: {
-      src: "/images/services/peinture/peinture-portail-metallique-exterieur.webp",
-      alt: "Portail métallique extérieur peint en vert",
-      largeur: 538,
-      hauteur: 866,
     },
   },
 ] as const;

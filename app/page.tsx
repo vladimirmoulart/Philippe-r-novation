@@ -13,7 +13,6 @@ import { Section } from "@/components/ui/section";
 export default function Accueil() {
   const selectionRealisations = realisations.slice(0, 3);
   const emplacementsVides = Array.from({ length: 3 - selectionRealisations.length });
-  const universAccueil = universServices.filter((univers) => univers.slug !== "peinture");
   const horairesAccueil = [
     { jours: "Du lundi au samedi", heures: entreprise.horaires[0].heures },
     entreprise.horaires[6],
@@ -98,7 +97,7 @@ export default function Accueil() {
           <Link href="/services" className="inline-flex min-h-11 items-center self-start font-bold text-brand underline-offset-4 hover:underline">Voir tous les services</Link>
         </div>
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {universAccueil.map((univers, index) => (
+          {universServices.map((univers, index) => (
             <Carte key={univers.slug} className="group flex min-h-72 flex-col overflow-hidden">
               <div className="mb-8 flex items-center justify-between">
                 <span className="grid h-11 w-11 place-items-center rounded-full bg-brand-subtle font-display text-sm font-extrabold text-brand">{String(index + 1).padStart(2, "0")}</span>

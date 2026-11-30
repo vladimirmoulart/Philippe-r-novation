@@ -8,9 +8,8 @@
 - `/services/toiture` — pose, rénovation, charpente, fenêtre de toit, cheminée, entretien et réparation présentés sur une page unique.
 - `/services/gouttiere-zinguerie` — gouttière et zinguerie sur une page unique.
 - `/services/facade` — ravalement, nettoyage et protection sur une page unique.
-- `/services/peinture` — peinture intérieure, boiseries et ferronneries sur une page unique.
 
-Les 13 métiers restent des données structurées et des sections éditoriales, sans route individuelle.
+Les 10 métiers retenus restent des données structurées et des sections éditoriales, sans route individuelle.
 - `/villes/{ville}` — 12 pages proposées : Rochegude, Bollène, Orange, Pierrelatte, Saint-Paul-Trois-Châteaux, Valréas, Vaison-la-Romaine, Nyons, Bagnols-sur-Cèze, Pont-Saint-Esprit, Suze-la-Rousse et Sainte-Cécile-les-Vignes.
 - `/realisations`.
 - `/demande-de-devis`.
@@ -70,9 +69,10 @@ Labels visibles, validation accessible, consentement informé, honeypot, limites
 | `/services/ravalement-de-facade/` | `/services/facade` |
 | `/services/nettoyage-de-facade/` | `/services/facade` |
 | `/services/hydrofuge-facade/` | `/services/facade` |
-| `/services/peinture-interieur/` | `/services/peinture` |
-| `/services/peinture-sur-ferronnerie/` | `/services/peinture` |
-| `/services/peinture-boiserie/` | `/services/peinture` |
+| `/services/peinture-interieur/` | `/services` |
+| `/services/peinture-sur-ferronnerie/` | `/services` |
+| `/services/peinture-boiserie/` | `/services` |
+| `/services/peinture/` | `/services` |
 | `/demande-de-devis/` | `/demande-de-devis` |
 
 ### Pages locales historiques
