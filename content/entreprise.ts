@@ -41,7 +41,7 @@ export const entreprise = {
       e164: "+33630267361",
     },
   } satisfies Record<string, Telephone>,
-  email: "contact@toiture-drome-gard-vaucluse.fr",
+  email: "contact@philipperenovation.fr",
   horaires: [
     { jours: "Lundi", heures: "08H00 - 19H45" },
     { jours: "Mardi", heures: "08H00 - 19H45" },

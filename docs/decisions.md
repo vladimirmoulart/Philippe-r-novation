@@ -2,13 +2,13 @@
 
 ## 1. Hébergement — validé
 
-Décision révisée le 21 novembre 2026 : export statique Next.js sur un hébergement OVHcloud. Aucun traitement serveur Next ; formulaires via un point d’envoi à choisir, redirections et en-têtes dans `.htaccess`.
+Décision révisée le 21 novembre 2026 : export statique Next.js sur un hébergement OVHcloud. Aucun traitement serveur Next ; redirections et en-têtes dans `.htaccess`. Le formulaire de contact utilise un point d’envoi PHP copié avec l’export statique.
 
 ## 2. Envoi des formulaires
 
-Recommandation : service transactionnel avec domaine authentifié et stockage temporaire maîtrisé, via route handler. Les photos devraient être limitées par type, taille et nombre, analysées côté serveur puis supprimées selon une durée documentée. Éviter le SMTP d’une boîte personnelle.
+Décision partielle : le formulaire de contact est envoyé par le serveur PHP de l’hébergement vers `contact@philipperenovation.fr`, avec validation serveur et honeypot. Le bon fonctionnement de `mail()` et l’authentification du domaine devront être testés sur l’hébergement réel.
 
-À choisir : prestataire, adresse destinataire, taille/nombre de photos, durée de conservation, sous-traitants et région d’hébergement.
+Restent à choisir pour le formulaire de devis : traitement des photographies, taille/nombre de fichiers, durée de conservation et éventuels sous-traitants.
 
 ## 3. Mesure d’audience et des conversions — orientation validée
 
@@ -26,15 +26,14 @@ Condition de publication : contenu local vérifié et au moins un élément conc
 
 ## 5. Regroupement des services — décision révisée
 
-Décision révisée : quatre pages thématiques au lieu de pages dédiées à chaque sous-métier, plus la page autonome d’urgence.
+Décision révisée : trois pages thématiques au lieu de pages dédiées à chaque sous-métier, plus la page autonome d’urgence.
 
 - Toiture : pose, rénovation, changement de tuiles, charpente, fenêtre de toit, cheminée, nettoyage, protection et réparation.
 - Urgence fuite : page conversion distincte.
 - Gouttière et zinguerie : pose, nettoyage, réparation et zinguerie.
 - Façade : ravalement, nettoyage et protection.
-- Peinture : intérieur, boiseries et ferronneries.
 
-Les 13 métiers restent présentés comme sections internes non cliquables. La peinture sur tuile reste une option de la page Toiture, uniquement après diagnostic et sans promesse d’étanchéité non prouvée.
+Les 10 métiers retenus restent présentés comme sections internes non cliquables. Les anciennes pages consacrées à la peinture redirigeront vers la vue d’ensemble des services, sauf la peinture sur tuile rattachée à la toiture.
 
 ## 6. Questions complémentaires indispensables
 

@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { entreprise } from "@/content/entreprise";
-import { FormulaireRappelCourt } from "@/components/formulaires/formulaire-rappel-court";
+import { FormulaireContact } from "@/components/formulaires/formulaire-contact";
 import { LienDevis } from "@/components/liens/lien-devis";
 import { LienEmail } from "@/components/liens/lien-email";
 import { LienTelephone } from "@/components/liens/lien-telephone";
@@ -76,10 +76,10 @@ export default function Contact() {
             </div>
           </div>
           <div className="p-8 sm:p-12">
-            <p className="mb-3 text-sm font-extrabold text-brand">Demande de rappel</p>
-            <h2 className="mb-4 text-[var(--font-size-h3)]">Quand souhaitez-vous être rappelé ?</h2>
-            <p className="mb-8 text-ink-muted">Le formulaire sera activé avec son point d’envoi lors de la phase 5.</p>
-            <FormulaireRappelCourt />
+            <p className="mb-3 text-sm font-extrabold text-brand">Formulaire de contact</p>
+            <h2 className="mb-4 text-[var(--font-size-h3)]">Écrivez-nous</h2>
+            <p className="mb-8 text-ink-muted">Décrivez votre demande afin que Philippe Rénovation puisse vous répondre.</p>
+            <FormulaireContact />
           </div>
         </div>
         <div className="mt-8 flex flex-col items-start justify-between gap-5 rounded-card bg-brand p-6 text-ink-inverse sm:flex-row sm:items-center sm:p-8">

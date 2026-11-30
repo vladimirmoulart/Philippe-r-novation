@@ -68,7 +68,7 @@ Le menu compte en réalité 11 entrées « Toiture », ce qui porte le total vis
 - Adresse : 89 chemin de la Gravière, 26790 Rochegude.
 - Téléphone fixe : 04 90 30 85 07 — cible attendue `tel:+33490308507`.
 - Mobile et urgences : 06 30 26 73 61 — cible attendue `tel:+33630267361`.
-- E-mail : `contact@toiture-drome-gard-vaucluse.fr`.
+- E-mail : `contact@philipperenovation.fr`.
 - Lundi à samedi : 08H00 - 19H45.
 - Dimanche : urgence seulement.
 - Page Facebook liée depuis certaines pages ; URL exacte à relever dans l’export.

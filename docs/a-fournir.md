@@ -47,7 +47,7 @@
 - `[À FOURNIR : style.css du thème enfant et wp-content/uploads/elementor/css/post-*.css]`.
 - `[À FOURNIR : export complet du sitemap et, si possible, de la médiathèque]`.
 - `[À FOURNIR : accès à l’hébergement OVHcloud et référence de l’offre au moment du déploiement]`.
-- `[À FOURNIR : solution d’envoi des formulaires, adresse destinataire et politique de conservation]`.
+- `[À FOURNIR : politique de conservation des demandes reçues par formulaire]`.
 - `[À FOURNIR : nombre, formats et taille maximale des photos acceptées]`.
 - `[À FOURNIR : solution de mesure d’audience/conversions retenue]`.
 - `[À FOURNIR : accès DNS et fenêtre de bascule]`.
