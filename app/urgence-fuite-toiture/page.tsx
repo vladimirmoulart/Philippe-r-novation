@@ -5,11 +5,9 @@ import { BlocAppel } from "@/components/blocs/bloc-appel";
 import { LienTelephone } from "@/components/liens/lien-telephone";
 import { HeroInterne } from "@/components/pages/hero-interne";
 import { Section } from "@/components/ui/section";
+import { creerMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Urgence fuite de toiture 7 j/7 à Rochegude",
-  description: "Fuite, tuile déplacée ou infiltration autour de Rochegude ? Appelez Philippe Rénovation au 06 30 26 73 61, urgences 7 j/7.",
-};
+export const metadata: Metadata = creerMetadata({ titre: "Urgence fuite de toiture 7 j/7 à Rochegude", description: "Fuite, tuile déplacée ou infiltration autour de Rochegude ? Appelez Philippe Rénovation au 06 30 26 73 61, urgences 7 j/7.", chemin: "/urgence-fuite-toiture" });
 
 export default function UrgenceFuite() {
   const faqJsonLd = {
@@ -29,6 +27,7 @@ export default function UrgenceFuite() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd).replace(/</g, "\\u003c") }} />
       <HeroInterne
+        cheminCourant="/urgence-fuite-toiture"
         titre="Urgence fuite de toiture 7 j/7"
         surtitre="Fuite, infiltration ou couverture endommagée"
         description={

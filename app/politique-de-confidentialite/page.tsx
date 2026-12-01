@@ -4,16 +4,15 @@ import { entreprise } from "@/content/entreprise";
 import { LienEmail } from "@/components/liens/lien-email";
 import { HeroInterne } from "@/components/pages/hero-interne";
 import { Section } from "@/components/ui/section";
+import { creerMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Politique de confidentialité",
-  description: "Traitements de données personnelles, formulaires et droits des visiteurs du site Philippe Rénovation.",
-};
+export const metadata: Metadata = creerMetadata({ titre: "Politique de confidentialité", description: "Traitements de données personnelles, formulaires et droits des visiteurs du site Philippe Rénovation.", chemin: "/politique-de-confidentialite" });
 
 export default function PolitiqueConfidentialite() {
   return (
     <>
       <HeroInterne
+        cheminCourant="/politique-de-confidentialite"
         titre="Politique de confidentialité"
         surtitre="Vos données personnelles"
         description="Cette politique présente les données utilisées lorsque vous contactez Philippe Rénovation, les raisons de leur traitement et les moyens d’exercer vos droits."
@@ -51,7 +50,6 @@ export default function PolitiqueConfidentialite() {
                   <li>Le suivi de la relation client et la défense des droits de l’entreprise peuvent relever de son intérêt légitime.</li>
                   <li>La conservation de certains documents peut reposer sur les obligations légales, comptables ou fiscales applicables.</li>
                 </ul>
-                <p>[À FOURNIR&nbsp;: validation définitive de la base légale associée à chaque traitement lors du choix du service d’envoi des formulaires]</p>
               </section>
 
               <section>
@@ -69,13 +67,11 @@ export default function PolitiqueConfidentialite() {
               <section>
                 <h2>Durées de conservation</h2>
                 <p>Les données sont conservées pendant une durée proportionnée à la finalité de la demande, puis archivées ou supprimées selon les obligations légales applicables.</p>
-                <p>[À FOURNIR&nbsp;: durées retenues pour les demandes sans suite, devis, échanges, photographies, contrats et données techniques]</p>
               </section>
 
               <section>
                 <h2>Hébergement et transferts hors de l’Union européenne</h2>
                 <p>L’hébergement est confié à OVH SAS, société établie en France. La localisation précise du centre de données dépendra de l’offre OVHcloud retenue.</p>
-                <p>[À FOURNIR&nbsp;: localisation contractuelle des données, pays de traitement des autres prestataires et garanties applicables en cas de transfert hors de l’Union européenne]</p>
               </section>
 
               <section>
@@ -113,7 +109,6 @@ export default function PolitiqueConfidentialite() {
             <p className="font-bold text-ink">Contact</p>
             <p className="mt-2">Pour toute question relative à vos données, contactez directement Philippe Rénovation.</p>
             <p className="mt-5"><LienEmail email={entreprise.email} contexte="confidentialite_encart" className="break-all font-bold text-brand underline underline-offset-4" /></p>
-            <p className="mt-6">Les mentions entre crochets seront complétées après le choix de l’hébergement et du service de formulaires.</p>
           </aside>
         </div>
       </Section>

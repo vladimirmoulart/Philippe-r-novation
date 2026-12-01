@@ -52,6 +52,10 @@ Les fichiers PNG fournis ont été convertis localement en WebP, sans installati
 | `charpente-bois-traditionnelle.webp` | Carte « Charpente » | Fichier client `charpente.png` | Droits à confirmer |
 | `reparation-souche-cheminee-toiture.webp` | Carte « Réparation de cheminée » | Fichier client `reparation-cheminee.png` | Droits à confirmer |
 | `remplacement-tuile-couverture.webp` | Carte « Réparation de toiture » | Fichier client `reparation-toiture.png` | Droits à confirmer |
+| `fenetre-de-toit-bois.webp` | Carte « Fenêtre de toit » | Fichier fourni `pexels-brettjordan-4482822.jpg` | Source exacte et droits à confirmer |
+| `nettoyage-demoussage-toiture-tuiles.webp` | Carte « Nettoyage et protection de toiture » | Fichier fourni `Demoussage_nettoyage.png` | Droits à confirmer |
+
+Les deux derniers fichiers ont été reçus le 1er décembre 2026, renommés avec des noms descriptifs et convertis en WebP. Les sources originales ont été remplacées par les versions optimisées dans le dépôt.
 
 ## Images des services gouttière et zinguerie reçues le 21 novembre 2026
 

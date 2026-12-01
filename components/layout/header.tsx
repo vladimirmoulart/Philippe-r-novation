@@ -76,7 +76,7 @@ export function Header() {
           <span className="logo-header-panel flex items-center">
             <Image
               src="/images/logo/logo-philippe-renovation.png"
-              alt="Philippe Rénovation — toiture, peinture et charpente"
+              alt="Philippe Rénovation — toiture, zinguerie et façade"
               width={600}
               height={148}
               priority

@@ -10,7 +10,7 @@
 - `/services/facade` — ravalement, nettoyage et protection sur une page unique.
 
 Les 10 métiers retenus restent des données structurées et des sections éditoriales, sans route individuelle.
-- `/villes/{ville}` — 12 pages proposées : Rochegude, Bollène, Orange, Pierrelatte, Saint-Paul-Trois-Châteaux, Valréas, Vaison-la-Romaine, Nyons, Bagnols-sur-Cèze, Pont-Saint-Esprit, Suze-la-Rousse et Sainte-Cécile-les-Vignes.
+- Les pages ville sont retirées de la cible actuelle. Les communes desservies restent présentées en texte simple, sans route locale dédiée.
 - `/realisations`.
 - `/demande-de-devis`.
 - `/etre-rappele`.
@@ -20,7 +20,7 @@ Les 10 métiers retenus restent des données structurées et des sections édito
 - `/politique-de-confidentialite`.
 - `/404` — route technique rendue par Next.js.
 
-Pont-Saint-Esprit est inclus dans la cible bien qu’aucune ancienne page correspondante n’ait été repérée dans le pied de page examiné. Chaque page ville ne sera publiée qu’avec des éléments réellement spécifiques et des réalisations vérifiées.
+Une page ville ne pourra être réintroduite qu’avec des éléments réellement spécifiques et des réalisations vérifiées.
 
 ## Gabarits
 
@@ -35,10 +35,6 @@ Héros local et urgence sans slider, univers de services, déroulé d’interven
 ### Service
 
 H1 unique, besoin client, situations prises en charge, diagnostic et déroulé, prix `[À FOURNIR]`, garanties factuelles, réalisations liées, zone, FAQ, appel et formulaire court.
-
-### Ville
-
-H1 service/zone, spécificités locales prouvées, types de couvertures observés, contraintes d’accès ou climatiques vérifiées, réalisations locales `[À FOURNIR]`, services pertinents, FAQ non générique, appel et formulaire court.
 
 ### Réalisation
 
@@ -77,8 +73,7 @@ Labels visibles, validation accessible, consentement informé, honeypot, limites
 
 ### Pages locales historiques
 
-- Toute combinaison historique d’un service avec l’une des 12 villes conservées redirige vers `/villes/{ville}` si la page cible répond réellement à l’intention locale.
-- Pour une ville supprimée, la page redirige vers le service cible correspondant, jamais vers l’accueil.
+- Toute ancienne page locale redirige vers la page du service correspondant, jamais vers une page ville générique ni systématiquement vers l’accueil.
 - Les anciennes pages « réparation fuite » redirigent vers `/urgence-fuite-toiture`.
 - Les variantes fautives, accents, codes postaux et slash final sont normalisés en une seule étape autant que possible.
 - Les doublons Saint-Alexandre et liens erronés sont consolidés.
@@ -89,6 +84,5 @@ Le fichier exécutable de redirections ne sera généré qu’après récupérat
 
 - Exhaustivité des sources à rediriger.
 - Compatibilité entre le choix d’hébergement et la stratégie de formulaires.
-- Disponibilité de contenu réellement spécifique pour les 12 villes.
 - Autorisation d’employer la marque Velux dans les contenus et métadonnées.
 

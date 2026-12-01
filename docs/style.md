@@ -17,12 +17,10 @@ Pour la phase 1, les typographies Montserrat et Roboto sont conservées via `nex
 
 ## Tokens observés ou à extraire
 
-| Catégorie | Valeur actuelle | Confiance | Décision proposée |
-|---|---:|---|---|
 | Token | Valeur phase 1 | Source/statut |
 |---|---:|---|
-| Police de titres | Montserrat 600–800 | Roofix ; conservée et auto-hébergée au build par `next/font`. |
-| Police de texte | Roboto 400–700 | Roofix ; conservée et auto-hébergée au build par `next/font`. |
+| Police de titres | Montserrat variable 600–800 | Roofix ; fichier WOFF2 latin stocké dans `app/fonts/` et chargé par `next/font/local`. |
+| Police de texte | Roboto variable 400–700 | Roofix ; fichier WOFF2 latin stocké dans `app/fonts/` et chargé par `next/font/local`. |
 | `brand` | `#d63a00` | Orange unique du site, proche de l’identité historique et compatible AA avec du texte blanc. |
 | `brand-hover` | `#9f3000` | Orange de survol accessible. |
 | `brand-subtle` | `#fffaf8` | Fond orange très clair. |

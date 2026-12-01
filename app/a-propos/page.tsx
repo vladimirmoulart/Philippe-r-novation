@@ -7,22 +7,19 @@ import { HeroInterne } from "@/components/pages/hero-interne";
 import { BoutonLien } from "@/components/ui/bouton";
 import { Carte } from "@/components/ui/carte";
 import { Section } from "@/components/ui/section";
+import { creerMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "À propos de Philippe Rénovation à Rochegude",
-  description: "Découvrez l’activité de Philippe Rénovation à Rochegude pour les travaux de toiture, zinguerie, façade et peinture.",
-};
+export const metadata: Metadata = creerMetadata({ titre: "À propos de Philippe Rénovation à Rochegude", description: "Découvrez l’activité de Philippe Rénovation à Rochegude pour les travaux de toiture, zinguerie et façade.", chemin: "/a-propos" });
 
 export default function APropos() {
   return <>
-    <HeroInterne titre="Philippe Rénovation, artisan à Rochegude" surtitre="À propos" description="Un interlocuteur local pour examiner votre besoin et vous orienter vers les travaux adaptés à votre toiture, votre façade ou vos supports à peindre." filAriane={[{ label: "À propos" }]} aside={<BoutonLien href="/contact" className="justify-self-start lg:justify-self-end">Présenter votre projet</BoutonLien>} />
+    <HeroInterne cheminCourant="/a-propos" titre="Philippe Rénovation, artisan à Rochegude" surtitre="À propos" description="Un interlocuteur local pour examiner votre besoin et vous orienter vers les travaux adaptés à votre toiture, votre zinguerie ou votre façade." filAriane={[{ label: "À propos" }]} aside={<BoutonLien href="/contact" className="justify-self-start lg:justify-self-end">Présenter votre projet</BoutonLien>} />
 
     <Section>
       <div className="grid gap-12 lg:grid-cols-[0.9fr_1.1fr] lg:items-start">
         <div className="rounded-card bg-brand-subtle p-7 sm:p-9">
           <p className="font-display text-2xl font-extrabold text-brand">{entreprise.nom}</p>
           <p className="mt-4 text-lg text-ink-muted">{entreprise.adresse.voie}<br />{entreprise.adresse.codePostal} {entreprise.adresse.ville}</p>
-          <p className="mt-7 text-sm text-ink-muted">[À FOURNIR : présentation de Philippe, composition de l’équipe, parcours et photographie autorisée]</p>
         </div>
         <div>
           <p className="mb-3 text-sm font-extrabold text-brand">Une demande examinée dans son contexte</p>
@@ -37,17 +34,33 @@ export default function APropos() {
     </Section>
 
     <Section className="bg-surface-muted">
-      <div className="max-w-3xl"><p className="mb-3 text-sm font-extrabold text-brand">Les domaines d’intervention</p><h2 className="mb-5">Un même contact pour l’enveloppe et les finitions du bâtiment</h2><p className="text-lg text-ink-muted">Les services sont organisés en quatre thèmes pour identifier rapidement le bon point d’entrée.</p></div>
-      <div className="mt-10 grid gap-5 sm:grid-cols-2">
+      <div className="max-w-3xl"><p className="mb-3 text-sm font-extrabold text-brand">Les domaines d’intervention</p><h2 className="mb-5">Un même contact pour l’enveloppe du bâtiment</h2><p className="text-lg text-ink-muted">Les services sont organisés en trois thèmes pour identifier rapidement le bon point d’entrée.</p></div>
+      <div className="mt-10 grid gap-5 md:grid-cols-3">
         {universServices.map((univers) => <Carte key={univers.slug}><h3 className="mb-3">{univers.titre}</h3><p className="mb-5 text-ink-muted">{univers.resume}</p><Link href={`/services/${univers.slug}`} className="font-bold text-brand underline-offset-4 hover:underline">Voir les services<span className="sr-only"> de {univers.titre}</span></Link></Carte>)}
       </div>
     </Section>
 
     <Section>
-      <div className="grid gap-8 lg:grid-cols-3">
-        <div><p className="mb-2 font-display text-lg font-extrabold text-brand">01</p><h2 className="mb-3 text-2xl">Écouter la demande</h2><p className="text-ink-muted">Vous expliquez le problème constaté, le bâtiment concerné et le résultat recherché.</p></div>
-        <div><p className="mb-2 font-display text-lg font-extrabold text-brand">02</p><h2 className="mb-3 text-2xl">Examiner les supports</h2><p className="text-ink-muted">L’état de la toiture, de la façade ou des surfaces permet d’écarter les réponses inadaptées.</p></div>
-        <div><p className="mb-2 font-display text-lg font-extrabold text-brand">03</p><h2 className="mb-3 text-2xl">Définir l’intervention</h2><p className="text-ink-muted">Le devis décrit les travaux retenus après les vérifications nécessaires.</p></div>
+      <div className="overflow-hidden rounded-card border border-border bg-surface-muted p-6 shadow-card sm:p-8 lg:p-10">
+        <div className="mb-8 max-w-2xl">
+          <p className="mb-2 text-sm font-extrabold text-brand">Une méthode simple</p>
+          <h2 className="text-[var(--font-size-h3)]">De votre demande au devis</h2>
+        </div>
+        <ol className="relative grid gap-4 md:grid-cols-3 md:gap-0 md:before:absolute md:before:left-[16.66%] md:before:right-[16.66%] md:before:top-5 md:before:h-px md:before:bg-border md:before:content-['']">
+          {[
+            { titre: "Écouter la demande", texte: "Vous expliquez le problème constaté, le bâtiment concerné et le résultat recherché." },
+            { titre: "Examiner les supports", texte: "L’état de la toiture ou de la façade permet d’écarter les réponses inadaptées." },
+            { titre: "Définir l’intervention", texte: "Le devis décrit les travaux retenus après les vérifications nécessaires." },
+          ].map((etape, index) => (
+            <li key={etape.titre} className="relative grid grid-cols-[2.75rem_1fr] gap-4 rounded-card bg-surface p-5 md:block md:rounded-none md:bg-transparent md:px-6 md:py-0 md:text-center">
+              <span className="relative z-10 grid h-10 w-10 place-items-center rounded-full bg-brand font-display text-xs font-extrabold text-ink-inverse shadow-card md:mx-auto md:mb-5">{String(index + 1).padStart(2, "0")}</span>
+              <div>
+                <h3 className="mb-2 text-lg">{etape.titre}</h3>
+                <p className="text-sm leading-6 text-ink-muted">{etape.texte}</p>
+              </div>
+            </li>
+          ))}
+        </ol>
       </div>
     </Section>
     <BlocAppel />

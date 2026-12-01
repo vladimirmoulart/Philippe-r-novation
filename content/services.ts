@@ -49,6 +49,12 @@ export const services: readonly Service[] = [
     titre: "Fenêtre de toit",
     resume: "Création ou remplacement d’une fenêtre de toit selon la configuration.",
     univers: "toiture",
+    image: {
+      src: "/images/services/toiture/fenetre-de-toit-bois.webp",
+      alt: "Fenêtre de toit ouverte avec cadre intérieur en bois",
+      largeur: 1600,
+      hauteur: 1200,
+    },
   },
   {
     slug: "reparation-cheminee",
@@ -67,6 +73,12 @@ export const services: readonly Service[] = [
     titre: "Nettoyage et protection de toiture",
     resume: "Nettoyage, démoussage et protection choisis après diagnostic du support.",
     univers: "toiture",
+    image: {
+      src: "/images/services/toiture/nettoyage-demoussage-toiture-tuiles.webp",
+      alt: "Nettoyage sous pression d’une couverture en tuiles",
+      largeur: 1600,
+      hauteur: 770,
+    },
   },
   {
     slug: "reparation-toiture",

@@ -1,6 +1,6 @@
 import { services } from "@/content/services";
 import { envoyerEmail } from "@/lib/email";
-import { emailValide, estUnRobot, reponseFormulaire, texteFormulaire } from "@/lib/formulaire-serveur";
+import { emailValide, estUnRobot, limiteEnvoiAtteinte, reponseFormulaire, texteFormulaire, verifierRequeteFormulaire } from "@/lib/formulaire-serveur";
 
 export const runtime = "nodejs";
 
@@ -12,8 +12,11 @@ const typesImages = new Set(["image/jpeg", "image/png", "image/webp"]);
 
 export async function POST(requete: Request) {
   try {
+    const requeteInvalide = verifierRequeteFormulaire(requete, 11 * 1024 * 1024);
+    if (requeteInvalide) return requeteInvalide;
     const donnees = await requete.formData();
     if (estUnRobot(donnees)) return reponseFormulaire("Votre demande a bien été envoyée.");
+    if (limiteEnvoiAtteinte(requete, "devis")) return reponseFormulaire("Trop de tentatives. Réessayez dans quelques minutes.", 429);
 
     const nom = texteFormulaire(donnees, "nom");
     const telephone = texteFormulaire(donnees, "telephone");

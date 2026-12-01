@@ -16,13 +16,11 @@ Recommandation : solution sans cookie auto-hébergée ou européenne correctemen
 
 Décision : solution sans cookie, à choisir précisément en phase 6. Une abstraction `track(event, data)` sans effet est intégrée dès la phase 1.
 
-## 4. Marque et villes — validé
+## 4. Marque et villes — décision révisée
 
 Marque : « Philippe Rénovation ».
 
-Villes : Rochegude, Bollène, Orange, Pierrelatte, Saint-Paul-Trois-Châteaux, Valréas, Vaison-la-Romaine, Nyons, Bagnols-sur-Cèze, Pont-Saint-Esprit, Suze-la-Rousse et Sainte-Cécile-les-Vignes.
-
-Condition de publication : contenu local vérifié et au moins un élément concret propre à chaque ville. Retirer toute ville sans matière réelle plutôt que produire une page interchangeable.
+Décision du 1er décembre 2026 : aucune page ville n’est publiée tant qu’un contenu local vérifié et au moins un élément concret propre à chaque commune ne sont pas disponibles. Les communes desservies restent affichées en texte simple dans le pied de page.
 
 ## 5. Regroupement des services — décision révisée
 
@@ -50,4 +48,21 @@ Les 10 métiers retenus restent présentés comme sections internes non cliquabl
 - Offre OVHcloud exacte et localisation contractuelle du centre de données.
 - Volume mensuel des formulaires et des photos.
 - Besoin d’un tableau de bord d’audience partagé.
+
+## 7. SEO technique — réalisé le 1er décembre 2026
+
+- Domaine canonique unique : `https://philipperenovation.fr`.
+- `sitemap.xml` et `robots.txt` générés par les conventions de métadonnées Next.js.
+- Canonical, titre, description et Open Graph uniques sur chaque page indexable.
+- Données structurées `RoofingContractor` globales, `BreadcrumbList` sur les pages internes et `FAQPage` sur les pages concernées.
+- Page 404 utile avec retour vers l’accueil, les services, les réalisations, le contact et le téléphone d’urgence.
+- Les routes `/api/` sont exclues de l’exploration.
+
+## 8. Sécurité applicative — renforcée le 1er décembre 2026
+
+- En-têtes générés par Next.js : CSP, HSTS, `X-Content-Type-Options`, `Referrer-Policy`, `Permissions-Policy`, `X-Frame-Options`, COOP et désactivation du DNS prefetch.
+- Version du framework masquée avec `poweredByHeader: false`.
+- Formulaires protégés par contrôle d’origine, contrôle du type de contenu, limite de taille avant lecture, honeypot et limitation par IP.
+- La CSP n’autorise la carte Google que dans une iframe déclenchée volontairement par le visiteur.
+- Next.js et `eslint-config-next` ont été mis à jour vers la version figée `16.4.6` le 1er décembre 2026.
 

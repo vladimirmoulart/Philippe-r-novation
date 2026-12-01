@@ -4,11 +4,9 @@ import { HeroInterne } from "@/components/pages/hero-interne";
 import { GalerieRealisations } from "@/components/realisations/galerie-realisations";
 import { Carte } from "@/components/ui/carte";
 import { Section } from "@/components/ui/section";
+import { creerMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Réalisations",
-  description: "Découvrez les chantiers de toiture, façade et peinture réalisés par Philippe Rénovation autour de Rochegude.",
-};
+export const metadata: Metadata = creerMetadata({ titre: "Réalisations de toiture et façade", description: "Découvrez les chantiers de toiture, façade et peinture réalisés par Philippe Rénovation autour de Rochegude.", chemin: "/realisations" });
 
 const informations = [
   { numero: "01", titre: "Le besoin", texte: "Le contexte du chantier et le problème constaté avant l’intervention." },
@@ -20,6 +18,7 @@ export default function Realisations() {
   return (
     <>
       <HeroInterne
+        cheminCourant="/realisations"
         titre="Nos réalisations autour de Rochegude"
         surtitre="Chantiers réalisés"
         description="Des exemples documentés pour comprendre le besoin, les travaux effectués et le résultat de chaque intervention."

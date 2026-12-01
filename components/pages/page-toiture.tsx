@@ -23,6 +23,7 @@ export function PageToiture() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd).replace(/</g, "\\u003c") }} />
       <HeroInterne
+        cheminCourant="/services/toiture"
         titre="Travaux de toiture à Rochegude et aux alentours"
         surtitre="Pose, rénovation, entretien et réparation"
         description="Une toiture doit être examinée dans son ensemble : tuiles, charpente, faîtage, rives, raccords et évacuation des eaux. Philippe Rénovation étudie le support avant de définir les travaux adaptés."

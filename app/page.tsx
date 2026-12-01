@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import type { Metadata } from "next";
 import { hydrofugeAccueil, pointsToitureAccueil, presentationAccueil } from "@/content/accueil";
 import { entreprise } from "@/content/entreprise";
 import { realisations } from "@/content/realisations";
@@ -8,12 +9,17 @@ import { BlocAppel } from "@/components/blocs/bloc-appel";
 import { CarteZoneIntervention } from "@/components/cartographie/carte-zone-intervention";
 import { LienTelephone } from "@/components/liens/lien-telephone";
 import { LienDevis } from "@/components/liens/lien-devis";
-import { Carte } from "@/components/ui/carte";
 import { Section } from "@/components/ui/section";
+import { creerMetadata } from "@/lib/seo";
+
+export const metadata: Metadata = creerMetadata({
+  titre: "Couvreur à Rochegude – Toiture, zinguerie, façade | Philippe Rénovation",
+  description: "Philippe Rénovation intervient à Rochegude et aux alentours pour vos travaux de toiture, zinguerie et façade, ainsi que pour les urgences de fuite.",
+  chemin: "/",
+});
 
 export default function Accueil() {
   const selectionRealisations = realisations.slice(0, 3);
-  const emplacementsVides = Array.from({ length: 3 - selectionRealisations.length });
   const horairesAccueil = entreprise.horaires;
 
   return (
@@ -35,7 +41,7 @@ export default function Accueil() {
               Artisan à Rochegude
             </p>
             <h1 className="mb-7 max-w-4xl tracking-[-0.035em]">Couvreur à Rochegude <span className="text-accent">—</span> Urgence fuite 7 j/7</h1>
-            <p className="mb-9 max-w-2xl text-[var(--font-size-lead)] text-ink-inverse/80">Toiture, gouttière, zinguerie, façade et peinture dans le secteur de Rochegude.</p>
+            <p className="mb-9 max-w-2xl text-[var(--font-size-lead)] text-ink-inverse/80">Toiture, gouttière, zinguerie et façade dans le secteur de Rochegude.</p>
             <div className="flex flex-wrap gap-3">
               <LienTelephone e164={entreprise.telephones.urgence.e164} contexte="hero_accueil" className="inline-flex min-h-12 items-center rounded-button bg-brand px-6 py-3 font-bold text-ink-inverse shadow-raised transition-[transform,background-color,box-shadow] hover:-translate-y-0.5 hover:bg-brand-hover">Appeler maintenant</LienTelephone>
               <LienDevis contexte="hero_accueil" className="inline-flex min-h-12 items-center rounded-button border border-ink-inverse/35 bg-ink-inverse/10 px-6 py-3 font-bold text-ink-inverse backdrop-blur-sm transition-colors hover:bg-ink-inverse/20">Demander un devis</LienDevis>
@@ -122,18 +128,40 @@ export default function Accueil() {
           </div>
           <Link href="/services" className="inline-flex min-h-11 items-center self-start font-bold text-brand underline-offset-4 hover:underline">Voir tous les services</Link>
         </div>
-        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {universServices.map((univers, index) => (
-            <Carte key={univers.slug} className="group flex min-h-72 flex-col overflow-hidden">
-              <div className="mb-8 flex items-center justify-between">
-                <span className="grid h-11 w-11 place-items-center rounded-full bg-brand-subtle font-display text-sm font-extrabold text-brand">{String(index + 1).padStart(2, "0")}</span>
-              </div>
-              <h3 className="mb-3">{univers.titre}</h3>
-              <p className="mb-4 text-ink-muted">{univers.resume}</p>
-              <p className="mb-6 text-sm font-bold text-ink-muted">{getServicesParUnivers(univers.slug).length} métiers sur une seule page</p>
-              <Link href={`/services/${univers.slug}`} className="mt-auto font-bold text-brand underline-offset-4 hover:underline">Découvrir ce thème<span className="sr-only"> : {univers.titre}</span></Link>
-            </Carte>
-          ))}
+        <div className="grid gap-5 lg:grid-cols-3">
+          {universServices.map((univers, index) => {
+            const prestations = getServicesParUnivers(univers.slug);
+            const image = prestations.find((service) => service.image)?.image;
+
+            return (
+              <Link
+                key={univers.slug}
+                href={`/services/${univers.slug}`}
+                className="group relative isolate flex min-h-[30rem] overflow-hidden rounded-card bg-surface-dark text-ink-inverse shadow-card transition-[transform,box-shadow] duration-300 hover:-translate-y-1 hover:shadow-raised focus-visible:-translate-y-1"
+                aria-label={`Découvrir le thème ${univers.titre}`}
+              >
+                {image ? (
+                  <Image
+                    src={image.src}
+                    alt=""
+                    fill
+                    sizes="(min-width: 1024px) 33vw, 100vw"
+                    className="object-cover transition-transform duration-700 ease-out group-hover:scale-105 group-focus-visible:scale-105"
+                  />
+                ) : null}
+                <div className="absolute inset-0 bg-gradient-to-t from-surface-dark via-surface-dark/55 to-surface-dark/10 transition-colors duration-300 group-hover:from-surface-dark" aria-hidden="true" />
+                <div className="relative z-10 flex w-full flex-col justify-end p-7 sm:p-8">
+                  <div className="mb-auto flex items-start justify-between gap-4">
+                    <span className="grid h-11 w-11 place-items-center rounded-full border border-ink-inverse/25 bg-surface-dark/45 font-display text-sm font-extrabold backdrop-blur-md">{String(index + 1).padStart(2, "0")}</span>
+                    <span className="rounded-full border border-ink-inverse/20 bg-surface-dark/45 px-3 py-1.5 text-xs font-bold backdrop-blur-md">{prestations.length} prestations</span>
+                  </div>
+                  <h3 className="mb-3 text-3xl text-ink-inverse">{univers.titre}</h3>
+                  <p className="mb-7 max-w-md text-ink-inverse/75">{univers.resume}</p>
+                  <span className="inline-flex min-h-11 w-fit items-center rounded-button bg-brand px-5 py-2.5 font-bold text-ink-inverse transition-colors group-hover:bg-brand-hover">Découvrir le thème<span className="sr-only"> {univers.titre}</span></span>
+                </div>
+              </Link>
+            );
+          })}
         </div>
       </Section>
 
@@ -207,22 +235,6 @@ export default function Accueil() {
                 <p className="mb-3 text-sm font-bold text-brand">{realisation.categorie} · {realisation.ville}</p>
                 <h3 className="mb-3">{realisation.titre}</h3>
                 <p className="text-ink-muted">{realisation.resume}</p>
-              </div>
-            </article>
-          ))}
-
-          {emplacementsVides.map((_, index) => (
-            <article key={`realisation-en-preparation-${index + 1}`} className="overflow-hidden rounded-card border border-border bg-surface shadow-card">
-              <div className="grid aspect-[4/3] place-items-center bg-surface-muted">
-                <div className="relative h-24 w-32" aria-hidden="true">
-                  <div className="absolute inset-x-0 bottom-0 h-16 rounded-card border-2 border-border bg-surface" />
-                  <div className="absolute left-5 top-3 h-16 w-24 -rotate-12 rounded-card border-2 border-brand bg-brand-subtle" />
-                </div>
-              </div>
-              <div className="p-6">
-                <p className="mb-3 text-sm font-bold text-brand">Réalisation {String(selectionRealisations.length + index + 1).padStart(2, "0")}</p>
-                <h3 className="mb-3">Chantier en cours de validation</h3>
-                <p className="text-ink-muted">Photographie, localisation et description à confirmer avant publication.</p>
               </div>
             </article>
           ))}

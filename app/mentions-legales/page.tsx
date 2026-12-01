@@ -4,16 +4,15 @@ import { LienEmail } from "@/components/liens/lien-email";
 import { LienTelephone } from "@/components/liens/lien-telephone";
 import { HeroInterne } from "@/components/pages/hero-interne";
 import { Section } from "@/components/ui/section";
+import { creerMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Mentions légales",
-  description: "Éditeur, immatriculation, hébergement et informations légales du site Philippe Rénovation.",
-};
+export const metadata: Metadata = creerMetadata({ titre: "Mentions légales", description: "Éditeur, immatriculation, hébergement et informations légales du site Philippe Rénovation.", chemin: "/mentions-legales" });
 
 export default function MentionsLegales() {
   return (
     <>
       <HeroInterne
+        cheminCourant="/mentions-legales"
         titre="Mentions légales"
         surtitre="Informations légales"
         description="Identification de l’éditeur du site Philippe Rénovation et informations relatives à son activité."
@@ -84,12 +83,6 @@ export default function MentionsLegales() {
               </section>
 
               <section>
-                <h2>Médiation de la consommation</h2>
-                <p>Après une réclamation écrite adressée à l’entreprise et restée sans solution, le consommateur peut saisir gratuitement le médiateur de la consommation dont relève l’entreprise, sous réserve des conditions de recevabilité applicables.</p>
-                <p>[À FOURNIR&nbsp;: nom, adresse et site internet du médiateur de la consommation]</p>
-              </section>
-
-              <section>
                 <h2>Propriété intellectuelle</h2>
                 <p>Les textes, photographies, logos, éléments graphiques et autres contenus présents sur ce site sont protégés par les règles relatives à la propriété intellectuelle. Toute reproduction ou adaptation nécessite l’autorisation préalable de leur titulaire, sauf exception prévue par la loi.</p>
               </section>
@@ -104,7 +97,6 @@ export default function MentionsLegales() {
           <aside className="rounded-card border border-border bg-surface-muted p-6 text-sm text-ink-muted">
             <p className="font-bold text-ink">Dernière mise à jour</p>
             <p className="mt-2">21 novembre 2026</p>
-            <p className="mt-5">Les mentions entre crochets restent à compléter avant la mise en ligne définitive.</p>
           </aside>
         </div>
       </Section>

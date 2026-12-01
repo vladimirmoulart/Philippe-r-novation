@@ -7,11 +7,9 @@ import { LienTelephone } from "@/components/liens/lien-telephone";
 import { HeroInterne } from "@/components/pages/hero-interne";
 import { Carte } from "@/components/ui/carte";
 import { Section } from "@/components/ui/section";
+import { creerMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Contact",
-  description: "Contactez Philippe Rénovation à Rochegude par téléphone ou par e-mail pour votre projet de toiture, façade ou peinture.",
-};
+export const metadata: Metadata = creerMetadata({ titre: "Contact", description: "Contactez Philippe Rénovation à Rochegude par téléphone ou par e-mail pour votre projet de toiture, zinguerie ou façade.", chemin: "/contact" });
 
 export default function Contact() {
   const adresse = `${entreprise.adresse.voie}, ${entreprise.adresse.codePostal} ${entreprise.adresse.ville}`;
@@ -20,9 +18,10 @@ export default function Contact() {
   return (
     <>
       <HeroInterne
+        cheminCourant="/contact"
         titre="Parlons de votre projet"
         surtitre="Nous contacter"
-        description="Une question sur votre toiture, votre façade ou vos travaux de peinture ? Contactez directement Philippe Rénovation."
+        description="Une question sur votre toiture, votre zinguerie ou votre façade ? Contactez directement Philippe Rénovation."
         filAriane={[{ label: "Contact" }]}
         aside={
           <div className="rounded-card border border-ink-inverse/15 bg-ink-inverse/10 p-5 backdrop-blur-md">

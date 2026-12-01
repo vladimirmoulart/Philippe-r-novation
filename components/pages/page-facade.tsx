@@ -21,6 +21,7 @@ export function PageFacade() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd).replace(/</g, "\\u003c") }} />
       <HeroInterne
+        cheminCourant="/services/facade"
         titre="Ravalement et nettoyage de façade à Rochegude"
         surtitre="Préparation, remise en état et protection des supports"
         description="Une façade ne se traite pas uniquement selon son apparence. La nature du support, l’adhérence des anciennes finitions, les fissures et les traces d’humidité orientent la préparation et le choix du revêtement."

@@ -3,19 +3,18 @@ import { BlocAppel } from "@/components/blocs/bloc-appel";
 import { CarrouselAvis } from "@/components/avis/carrousel-avis";
 import { HeroInterne } from "@/components/pages/hero-interne";
 import { Section } from "@/components/ui/section";
+import { creerMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Avis clients",
-  description: "Consultez les avis de clients de Philippe Rénovation pour des travaux de toiture, façade et peinture.",
-};
+export const metadata: Metadata = creerMetadata({ titre: "Avis clients", description: "Consultez les avis de clients de Philippe Rénovation pour des travaux de toiture, zinguerie et façade.", chemin: "/avis" });
 
 export default function PageAvis() {
   return (
     <>
       <HeroInterne
+        cheminCourant="/avis"
         titre="Avis clients"
         surtitre="Retours d’expérience"
-        description="Des retours concrets sur des interventions de toiture, de façade et de peinture."
+        description="Des retours concrets sur des interventions de toiture, de zinguerie et de façade."
         filAriane={[{ label: "Avis clients" }]}
         aside={(
           <div className="relative overflow-hidden rounded-card border border-ink-inverse/15 bg-ink-inverse p-6 text-ink shadow-raised sm:p-8">

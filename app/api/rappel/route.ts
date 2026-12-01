@@ -1,5 +1,5 @@
 import { envoyerEmail } from "@/lib/email";
-import { estUnRobot, reponseFormulaire, texteFormulaire } from "@/lib/formulaire-serveur";
+import { estUnRobot, limiteEnvoiAtteinte, reponseFormulaire, texteFormulaire, verifierRequeteFormulaire } from "@/lib/formulaire-serveur";
 
 export const runtime = "nodejs";
 
@@ -7,8 +7,11 @@ const creneauxAutorises = ["Matin", "Après-midi", "Fin de journée"];
 
 export async function POST(requete: Request) {
   try {
+    const requeteInvalide = verifierRequeteFormulaire(requete, 32 * 1024);
+    if (requeteInvalide) return requeteInvalide;
     const donnees = await requete.formData();
     if (estUnRobot(donnees)) return reponseFormulaire("Votre demande a bien été envoyée.");
+    if (limiteEnvoiAtteinte(requete, "rappel")) return reponseFormulaire("Trop de tentatives. Réessayez dans quelques minutes.", 429);
 
     const nom = texteFormulaire(donnees, "nom");
     const telephone = texteFormulaire(donnees, "telephone");

@@ -21,6 +21,7 @@ export function PageGouttiereZinguerie() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd).replace(/</g, "\\u003c") }} />
       <HeroInterne
+        cheminCourant="/services/gouttiere-zinguerie"
         titre="Gouttière et zinguerie à Rochegude"
         surtitre="Collecte des eaux pluviales et raccords de toiture"
         description="Une gouttière efficace ne dépend pas seulement de son état visible. Sa pente, ses fixations, ses raccords et ses descentes doivent former un parcours continu jusqu’à l’évacuation de l’eau."

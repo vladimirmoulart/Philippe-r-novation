@@ -4,6 +4,7 @@ import { universServices } from "@/content/services";
 import { PageFacade } from "@/components/pages/page-facade";
 import { PageGouttiereZinguerie } from "@/components/pages/page-gouttiere-zinguerie";
 import { PageToiture } from "@/components/pages/page-toiture";
+import { creerMetadata } from "@/lib/seo";
 
 export const dynamicParams = false;
 
@@ -16,22 +17,13 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const univers = universServices.find((item) => item.slug === slug);
   if (!univers) return {};
   if (univers.slug === "toiture") {
-    return {
-      title: "Travaux de toiture à Rochegude",
-      description: "Pose, rénovation, entretien et réparation de toiture autour de Rochegude avec Philippe Rénovation. Charpente, tuiles, cheminée et fenêtre de toit.",
-    };
+    return creerMetadata({ titre: "Travaux de toiture à Rochegude", description: "Pose, rénovation, entretien et réparation de toiture autour de Rochegude avec Philippe Rénovation. Charpente, tuiles, cheminée et fenêtre de toit.", chemin: "/services/toiture" });
   }
   if (univers.slug === "gouttiere-zinguerie") {
-    return {
-      title: "Gouttière et zinguerie à Rochegude",
-      description: "Pose, réparation et nettoyage de gouttières, raccords et zinguerie de toiture autour de Rochegude avec Philippe Rénovation.",
-    };
+    return creerMetadata({ titre: "Gouttière et zinguerie à Rochegude", description: "Pose, réparation et nettoyage de gouttières, raccords et zinguerie de toiture autour de Rochegude avec Philippe Rénovation.", chemin: "/services/gouttiere-zinguerie" });
   }
   if (univers.slug === "facade") {
-    return {
-      title: "Ravalement et nettoyage de façade à Rochegude",
-      description: "Nettoyage, préparation, ravalement et protection de façade autour de Rochegude avec Philippe Rénovation.",
-    };
+    return creerMetadata({ titre: "Ravalement et nettoyage de façade à Rochegude", description: "Nettoyage, préparation, ravalement et protection de façade autour de Rochegude avec Philippe Rénovation.", chemin: "/services/facade" });
   }
   return {};
 }

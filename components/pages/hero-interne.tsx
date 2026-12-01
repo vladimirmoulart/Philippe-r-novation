@@ -8,12 +8,14 @@ export function HeroInterne({
   description,
   filAriane,
   aside,
+  cheminCourant,
 }: {
   titre: string;
   surtitre?: string;
   description?: ReactNode;
   filAriane: ElementFilAriane[];
   aside?: ReactNode;
+  cheminCourant: string;
 }) {
   return (
     <section className="relative isolate overflow-hidden px-4 py-10 text-ink-inverse sm:px-6 sm:py-14 lg:px-8">
@@ -28,7 +30,7 @@ export function HeroInterne({
       <div className="absolute inset-0 -z-10 bg-surface-dark/65" aria-hidden="true" />
 
       <div className="mx-auto max-w-content">
-        <FilAriane inverse elements={filAriane} />
+        <FilAriane inverse elements={filAriane} cheminCourant={cheminCourant} />
         <div className={`mt-8 grid gap-7 ${aside ? "lg:grid-cols-[1.2fr_0.8fr] lg:items-end" : ""}`}>
           <div className="max-w-3xl">
             {surtitre && <p className="mb-2 text-sm font-extrabold text-brand">{surtitre}</p>}
