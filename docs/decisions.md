@@ -2,13 +2,13 @@
 
 ## 1. Hébergement — validé
 
-Décision révisée le 21 novembre 2026 : export statique Next.js sur un hébergement OVHcloud. Aucun traitement serveur Next ; redirections et en-têtes dans `.htaccess`. Le formulaire de contact utilise un point d’envoi PHP copié avec l’export statique.
+Décision révisée le 1er décembre 2026 : application Next.js exécutée en mode serveur Node.js sur un VPS OVHcloud, derrière Caddy. Les Route Handlers traitent les formulaires ; les redirections et en-têtes seront répartis entre Next.js et Caddy.
 
 ## 2. Envoi des formulaires
 
-Décision partielle : le formulaire de contact est envoyé par le serveur PHP de l’hébergement vers `contact@philipperenovation.fr`, avec validation serveur et honeypot. Le bon fonctionnement de `mail()` et l’authentification du domaine devront être testés sur l’hébergement réel.
+Décision : les formulaires Contact, Devis et Rappel utilisent des Route Handlers Next.js et le SMTP OVH (`ssl0.ovh.net`, port 465, SSL/TLS). Les identifiants sont fournis uniquement par variables d’environnement sur le VPS.
 
-Restent à choisir pour le formulaire de devis : traitement des photographies, taille/nombre de fichiers, durée de conservation et éventuels sous-traitants.
+Le formulaire de devis accepte au maximum 3 photographies JPEG, PNG ou WebP, limitées à 5 Mo chacune et 10 Mo au total. La durée de conservation des demandes reste à confirmer.
 
 ## 3. Mesure d’audience et des conversions — orientation validée
 

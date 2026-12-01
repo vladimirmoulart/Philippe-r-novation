@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useState, type FormEvent } from "react";
 import { Bouton } from "@/components/ui/bouton";
+import { envoyerFormulaire } from "@/lib/formulaire-client";
 import { track } from "@/lib/tracking";
 
 const champ = "min-h-11 w-full rounded-button border border-border bg-surface px-3 py-2 text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand";
@@ -17,41 +18,18 @@ export function FormulaireContact() {
     event.preventDefault();
     const formulaire = event.currentTarget;
 
-    if (window.location.protocol === "file:" || ["localhost", "127.0.0.1"].includes(window.location.hostname)) {
-      setEtat("erreur");
-      setMessageStatut("L’envoi ne peut pas être testé dans l’aperçu local Next.js, car celui-ci n’exécute pas PHP. Testez le formulaire après déploiement sur l’hébergement PHP.");
-      return;
-    }
-
     setEtat("envoi");
     setMessageStatut("Envoi de votre message en cours…");
 
     try {
-      const reponse = await fetch("/formulaire-contact.php", {
-        method: "POST",
-        body: new FormData(formulaire),
-        headers: { Accept: "application/json" },
-      });
-      const contenu = await reponse.text();
-      let resultat: { message?: string } = {};
-
-      try {
-        resultat = JSON.parse(contenu) as { message?: string };
-      } catch {
-        throw new Error("Le serveur n’a pas renvoyé une réponse valide. Vérifiez que PHP est activé sur l’hébergement.");
-      }
-
-      if (!reponse.ok) throw new Error(resultat.message || "L’envoi a échoué.");
-
+      const confirmation = await envoyerFormulaire("/api/contact", new FormData(formulaire));
       track("form_submit", { formulaire: "contact" });
       formulaire.reset();
       setEtat("succes");
-      setMessageStatut(resultat.message || "Votre message a bien été envoyé.");
+      setMessageStatut(confirmation);
     } catch (erreur) {
       setEtat("erreur");
-      setMessageStatut(erreur instanceof Error && erreur.message !== "The string did not match the expected pattern."
-        ? erreur.message
-        : "Impossible de joindre le point d’envoi du formulaire. Vérifiez le déploiement PHP ou contactez-nous par téléphone.");
+      setMessageStatut(erreur instanceof Error ? erreur.message : "Impossible de joindre le point d’envoi du formulaire.");
     }
   }
 

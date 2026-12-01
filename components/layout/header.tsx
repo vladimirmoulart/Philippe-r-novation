@@ -71,7 +71,7 @@ export function Header() {
         </div>
       </div>
 
-      <div className="grid min-h-20 w-full grid-cols-[1fr_auto] items-center gap-4 sm:grid-cols-[1fr_auto_auto] xl:grid-cols-[auto_minmax(0,1fr)_auto]">
+      <div className="grid min-h-24 w-full grid-cols-[1fr_auto] items-center gap-4 sm:grid-cols-[1fr_auto_auto] xl:grid-cols-[auto_minmax(0,1fr)_auto]">
         <Link href="/" className="flex shrink-0 items-center transition-opacity hover:opacity-90" aria-label="Philippe Rénovation — accueil">
           <span className="logo-header-panel flex items-center">
             <Image
@@ -80,12 +80,12 @@ export function Header() {
               width={600}
               height={148}
               priority
-              className="relative z-10 h-auto w-40 sm:w-44"
+              className="relative z-10 h-auto w-48 sm:w-52"
             />
           </span>
         </Link>
 
-        <nav aria-label="Navigation principale" className="hidden items-center justify-self-center gap-3 xl:flex 2xl:gap-5">
+        <nav aria-label="Navigation principale" className="hidden items-center justify-self-center gap-2 xl:flex 2xl:gap-5">
           <div ref={menuServicesRef} className="relative">
             <button
               ref={boutonServicesRef}
@@ -94,7 +94,7 @@ export function Header() {
               aria-controls="menu-nos-services"
               aria-haspopup="true"
               onClick={() => setServicesOuverts((actuel) => !actuel)}
-              className={`inline-flex min-h-11 items-center gap-2 rounded-button px-4 py-3 text-base font-bold hover:bg-ink-inverse/10 ${servicesOuverts ? "bg-ink-inverse/10" : ""}`}
+              className={`inline-flex min-h-12 items-center gap-2 rounded-button px-4 py-3 text-lg font-bold hover:bg-ink-inverse/10 ${servicesOuverts ? "bg-ink-inverse/10" : ""}`}
             >
               Nos services
               <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" className="h-4 w-4 text-accent" stroke="currentColor" strokeWidth="2.25" strokeLinecap="round" strokeLinejoin="round">
@@ -112,10 +112,10 @@ export function Header() {
               </div>
             )}
           </div>
-          <Link href="/urgence-fuite-toiture" className="rounded-button px-4 py-3 text-base font-bold hover:bg-ink-inverse/10">Urgence</Link>
-          <Link href="/realisations" className="rounded-button px-4 py-3 text-base font-bold hover:bg-ink-inverse/10">Réalisations</Link>
-          <Link href="/a-propos" className="rounded-button px-4 py-3 text-base font-bold hover:bg-ink-inverse/10">À propos</Link>
-          <Link href="/avis" className="rounded-button px-4 py-3 text-base font-bold hover:bg-ink-inverse/10">Avis</Link>
+          <Link href="/urgence-fuite-toiture" className="rounded-button px-4 py-3 text-lg font-bold hover:bg-ink-inverse/10">Urgence</Link>
+          <Link href="/realisations" className="rounded-button px-4 py-3 text-lg font-bold hover:bg-ink-inverse/10">Réalisations</Link>
+          <Link href="/a-propos" className="rounded-button px-4 py-3 text-lg font-bold hover:bg-ink-inverse/10">À propos</Link>
+          <Link href="/avis" className="rounded-button px-4 py-3 text-lg font-bold hover:bg-ink-inverse/10">Avis</Link>
         </nav>
 
         <div className="hidden shrink-0 items-center sm:flex">
@@ -125,18 +125,18 @@ export function Header() {
               alt="Artisan"
               width={1280}
               height={910}
-              className="h-12 w-auto object-contain"
+              className="h-16 w-auto object-contain"
             />
             <Image
               src="/images/accueil/garantie-decennale-10-ans-bps.webp"
               alt="Assurance responsabilité civile décennale"
               width={656}
               height={600}
-              className="h-12 w-auto object-contain"
+              className="h-16 w-auto object-contain"
             />
           </div>
           <Link href="/contact" className="flex shrink-0 items-center font-bold text-ink-inverse transition-opacity hover:opacity-90">
-            <span className="contact-header-panel flex items-center justify-center gap-3 font-display text-lg font-extrabold">
+            <span className="contact-header-panel flex items-center justify-center gap-3 font-display text-xl font-extrabold">
               <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" className="h-5 w-5 shrink-0" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                 <rect x="3" y="5" width="18" height="14" rx="2" />
                 <path d="m3 7 9 6 9-6" />

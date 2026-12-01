@@ -63,7 +63,7 @@ export default function PolitiqueConfidentialite() {
                 <h2>Destinataires et sous-traitants</h2>
                 <p>Les données sont accessibles à Philippe WINAUD TUMBACH et, uniquement lorsque cela est nécessaire, aux prestataires techniques chargés de l’hébergement ou de la maintenance du site.</p>
                 <p>Les données ne sont pas vendues.</p>
-                <p>Le formulaire de contact est traité par un script PHP hébergé avec le site puis transmis à l’adresse professionnelle de Philippe Rénovation. Le site est hébergé par OVH SAS, 2 rue Kellermann, 59100 Roubaix, France.</p>
+                <p>Les formulaires sont traités par le serveur qui héberge le site, puis transmis à l’adresse professionnelle de Philippe Rénovation au moyen du service de messagerie OVH. Le site est hébergé par OVH SAS, 2 rue Kellermann, 59100 Roubaix, France.</p>
               </section>
 
               <section>

@@ -106,7 +106,7 @@ summary {
 .logo-header-panel,
 .contact-header-panel {
   position: relative;
-  min-height: 5rem;
+  min-height: 6rem;
   overflow: hidden;
   background-color: var(--color-accent);
   isolation: isolate;
@@ -118,8 +118,8 @@ summary {
 }
 
 .contact-header-panel {
-  min-width: 10.5rem;
-  padding: 0.75rem 1.5rem 0.75rem 2.75rem;
+  min-width: 12rem;
+  padding: 0.75rem 1.75rem 0.75rem 3rem;
   clip-path: polygon(12% 0, 100% 0, 100% 100%, 0 100%);
 }
 

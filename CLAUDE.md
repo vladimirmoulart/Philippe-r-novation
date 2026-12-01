@@ -8,12 +8,12 @@ Refonte en code du site vitrine de Philippe Rénovation, artisan couvreur-peintr
 
 - Next.js App Router, TypeScript strict, ESLint et Tailwind CSS ; versions exactes dans `package.json`.
 - Contenu typé dans `content/`, sans CMS.
-- Export statique obligatoire avec `output: "export"` et déploiement sur un hébergement OVHcloud.
-- Interdits : route handlers, middleware, Server Actions, redirections Next et toute dépendance serveur à l’exécution.
-- Formulaires complets côté interface mais sans envoi jusqu’à la phase 5.
+- Déploiement en mode serveur Node.js sur un VPS OVHcloud, derrière Caddy ; ne pas réactiver `output: "export"`.
+- Route Handlers autorisés pour les formulaires. Les secrets SMTP restent exclusivement dans les variables d’environnement du serveur.
+- Formulaires envoyés par SMTP OVH vers `contact@philipperenovation.fr`.
 - Images pré-optimisées au build en AVIF/WebP et tailles adaptées ; aucun optimiseur Next à l’exécution.
 - Polices auto-hébergées par `next/font`. Aucun CDN ni domaine tiers chargé sans action/consentement.
-- Redirections 301 et en-têtes de sécurité générés en `.htaccess` en phase 6.
+- Redirections 301 et en-têtes de sécurité configurés dans Next.js et/ou Caddy en phase 6.
 
 ## Règles permanentes
 

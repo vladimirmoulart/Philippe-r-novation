@@ -43,13 +43,8 @@ export const entreprise = {
   } satisfies Record<string, Telephone>,
   email: "contact@philipperenovation.fr",
   horaires: [
-    { jours: "Lundi", heures: "08H00 - 19H45" },
-    { jours: "Mardi", heures: "08H00 - 19H45" },
-    { jours: "Mercredi", heures: "08H00 - 19H45" },
-    { jours: "Jeudi", heures: "08H00 - 19H45" },
-    { jours: "Vendredi", heures: "08H00 - 19H45" },
-    { jours: "Samedi", heures: "08H00 - 19H45" },
-    { jours: "Dimanche", heures: "Urgence seulement" },
+    { jours: "Lundi–samedi", heures: "08H00 - 19H45" },
+    { jours: "Dimanche", heures: "Urgences uniquement" },
   ] satisfies Horaire[],
   zone: "Drôme, Gard, Vaucluse, Ardèche et Bouches-du-Rhône, selon les communes indiquées sur le site",
   assuranceDecennale: {

@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import { hydrofugeAccueil, pointsToitureAccueil, presentationAccueil } from "@/content/accueil";
 import { entreprise } from "@/content/entreprise";
 import { realisations } from "@/content/realisations";
 import { getServicesParUnivers, universServices } from "@/content/services";
@@ -13,10 +14,7 @@ import { Section } from "@/components/ui/section";
 export default function Accueil() {
   const selectionRealisations = realisations.slice(0, 3);
   const emplacementsVides = Array.from({ length: 3 - selectionRealisations.length });
-  const horairesAccueil = [
-    { jours: "Du lundi au samedi", heures: entreprise.horaires[0].heures },
-    entreprise.horaires[6],
-  ];
+  const horairesAccueil = entreprise.horaires;
 
   return (
     <>
@@ -29,7 +27,7 @@ export default function Accueil() {
           sizes="100vw"
           className="object-cover object-center"
         />
-        <div className="absolute inset-0 bg-surface-dark/80" aria-hidden="true" />
+        <div className="absolute inset-0 bg-surface-dark/65" aria-hidden="true" />
         <div className="relative z-10 grid min-h-[36rem] items-center gap-12 py-10 lg:grid-cols-[minmax(0,1.35fr)_minmax(20rem,0.65fr)] lg:py-16">
           <div className="max-w-4xl">
             <p className="mb-6 inline-flex items-center gap-2 rounded-full border border-ink-inverse/20 bg-ink-inverse/10 px-4 py-2 text-sm font-bold text-ink-inverse">
@@ -87,6 +85,34 @@ export default function Accueil() {
         </div>
       </section>
 
+      <Section>
+        <div className="grid overflow-hidden rounded-card border border-border bg-surface shadow-card lg:grid-cols-[minmax(20rem,0.75fr)_minmax(0,1.25fr)]">
+          <div className="relative flex flex-col justify-between overflow-hidden bg-brand p-8 text-ink-inverse sm:p-10 lg:p-12">
+            <div className="absolute -left-20 -top-20 h-64 w-64 rounded-full border border-ink-inverse/15" aria-hidden="true" />
+            <div className="absolute -bottom-16 -right-10 h-48 w-48 rounded-full bg-ink-inverse/10" aria-hidden="true" />
+            <div className="relative z-10">
+              <p className="mb-4 text-sm font-extrabold text-ink-inverse/75">{presentationAccueil.surtitre}</p>
+              <h2 className="max-w-lg tracking-[-0.025em] text-ink-inverse">{presentationAccueil.titre}</h2>
+            </div>
+            <Link href="/a-propos" className="relative z-10 mt-10 inline-flex min-h-11 self-start items-center rounded-button bg-surface px-5 py-2.5 font-bold text-ink hover:bg-surface-muted">Découvrir Philippe Rénovation</Link>
+          </div>
+          <div className="p-8 sm:p-10 lg:p-12">
+            <div className="grid gap-4 text-lg text-ink-muted">
+              {presentationAccueil.paragraphes.map((paragraphe) => <p key={paragraphe}>{paragraphe}</p>)}
+            </div>
+            <ol className="mt-10 grid gap-6 border-t border-border pt-8 md:grid-cols-3" aria-label="Les engagements de Philippe Rénovation">
+              {presentationAccueil.engagements.map((engagement, index) => (
+                <li key={engagement.titre}>
+                  <p className="mb-3 text-sm font-extrabold text-brand">{String(index + 1).padStart(2, "0")}</p>
+                  <h3 className="mb-2 text-xl">{engagement.titre}</h3>
+                  <p className="text-sm leading-6 text-ink-muted">{engagement.texte}</p>
+                </li>
+              ))}
+            </ol>
+          </div>
+        </div>
+      </Section>
+
       <Section className="bg-surface-muted">
         <div className="mb-12 flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
           <div className="max-w-2xl">
@@ -108,6 +134,56 @@ export default function Accueil() {
               <Link href={`/services/${univers.slug}`} className="mt-auto font-bold text-brand underline-offset-4 hover:underline">Découvrir ce thème<span className="sr-only"> : {univers.titre}</span></Link>
             </Carte>
           ))}
+        </div>
+      </Section>
+
+      <Section className="bg-surface-dark text-ink-inverse">
+        <div className="max-w-4xl">
+            <p className="mb-3 text-sm font-extrabold text-accent">{hydrofugeAccueil.surtitre}</p>
+            <h2 className="mb-6 text-ink-inverse tracking-[-0.025em]">{hydrofugeAccueil.titre}</h2>
+            <div className="grid gap-4 text-lg text-ink-inverse/75">
+              {hydrofugeAccueil.paragraphes.map((paragraphe) => <p key={paragraphe}>{paragraphe}</p>)}
+            </div>
+            <Link href="/services/toiture" className="mt-8 inline-flex min-h-11 items-center rounded-button bg-brand px-6 py-3 font-bold text-ink-inverse hover:bg-brand-hover">Découvrir l’entretien de toiture</Link>
+        </div>
+      </Section>
+
+      <Section>
+        <div className="mx-auto mb-12 max-w-3xl text-center">
+          <p className="mb-3 text-sm font-extrabold text-brand">Toiture Drôme, Gard et Vaucluse</p>
+          <h2 className="mb-4 tracking-[-0.025em]">Une toiture considérée dans son ensemble</h2>
+          <p className="text-lg text-ink-muted">Une intervention cohérente tient compte de la structure, de la couverture, des fixations et de l’évacuation des eaux pluviales.</p>
+        </div>
+        <div className="grid items-center gap-6 xl:grid-cols-[minmax(13rem,0.75fr)_minmax(26rem,1.5fr)_minmax(13rem,0.75fr)] xl:gap-8">
+          <div className="order-2 grid gap-5 sm:grid-cols-2 xl:order-1 xl:grid-cols-1">
+            {pointsToitureAccueil.slice(0, 2).map((point, index) => (
+              <article key={point.titre} className="rounded-card border border-border bg-surface p-6 shadow-card xl:text-right">
+                <p className="mb-3 text-sm font-extrabold text-brand">{String(index + 1).padStart(2, "0")}</p>
+                <h3 className="mb-3 text-2xl">{point.titre}</h3>
+                <p className="text-ink-muted">{point.texte}</p>
+              </article>
+            ))}
+          </div>
+          <div className="relative order-1 overflow-hidden rounded-card bg-brand-subtle px-3 pb-2 pt-8 xl:order-2">
+            <div className="absolute inset-x-10 bottom-5 h-24 rounded-full bg-brand/10 blur-2xl" aria-hidden="true" />
+            <Image
+              src="/images/accueil/schema-toiture-charpente-zinguerie.png"
+              alt="Schéma d’une maison montrant la charpente, la couverture et les éléments de toiture"
+              width={707}
+              height={428}
+              sizes="(min-width: 1280px) 45vw, 100vw"
+              className="relative z-10 h-auto w-full"
+            />
+          </div>
+          <div className="order-3 grid gap-5 sm:grid-cols-2 xl:grid-cols-1">
+            {pointsToitureAccueil.slice(2).map((point, index) => (
+              <article key={point.titre} className="rounded-card border border-border bg-surface p-6 shadow-card">
+                <p className="mb-3 text-sm font-extrabold text-brand">{String(index + 3).padStart(2, "0")}</p>
+                <h3 className="mb-3 text-2xl">{point.titre}</h3>
+                <p className="text-ink-muted">{point.texte}</p>
+              </article>
+            ))}
+          </div>
         </div>
       </Section>
 
