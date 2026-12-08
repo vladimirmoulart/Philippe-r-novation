@@ -27,7 +27,7 @@ export function HeroInterne({
         sizes="100vw"
         className="-z-20 object-cover object-center"
       />
-      <div className="absolute inset-0 -z-10 bg-surface-dark/65" aria-hidden="true" />
+      <div className="absolute inset-0 -z-10 bg-surface-dark/35" aria-hidden="true" />
 
       <div className="mx-auto max-w-content">
         <FilAriane inverse elements={filAriane} cheminCourant={cheminCourant} />

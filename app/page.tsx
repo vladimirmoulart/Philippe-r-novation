@@ -33,7 +33,7 @@ export default function Accueil() {
           sizes="100vw"
           className="object-cover object-center"
         />
-        <div className="absolute inset-0 bg-surface-dark/65" aria-hidden="true" />
+        <div className="absolute inset-0 bg-surface-dark/35" aria-hidden="true" />
         <div className="relative z-10 grid min-h-[36rem] items-center gap-12 py-10 lg:grid-cols-[minmax(0,1.35fr)_minmax(20rem,0.65fr)] lg:py-16">
           <div className="max-w-4xl">
             <p className="mb-6 inline-flex items-center gap-2 rounded-full border border-ink-inverse/20 bg-ink-inverse/10 px-4 py-2 text-sm font-bold text-ink-inverse">
