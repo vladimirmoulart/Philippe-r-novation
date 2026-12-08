@@ -20,7 +20,7 @@ export default function Introuvable() {
           <h1 className="mb-5 text-ink-inverse">Cette page n’existe plus</h1>
           <p className="mb-8 max-w-xl text-lg text-ink-inverse/75">L’adresse demandée est incorrecte ou la page a été déplacée. Retrouvez les principales rubriques du site ou appelez directement Philippe Rénovation.</p>
           <div className="flex flex-wrap gap-3">
-            <Link href="/" className="inline-flex min-h-12 items-center rounded-button bg-brand px-6 py-3 font-bold text-ink-inverse hover:bg-brand-hover">Retour à l’accueil</Link>
+            <Link href="/" className="inline-flex min-h-12 items-center rounded-button bg-brand px-6 py-3 font-bold text-on-brand hover:bg-brand-hover">Retour à l’accueil</Link>
             <LienTelephone e164={entreprise.telephones.urgence.e164} contexte="404" className="inline-flex min-h-12 items-center rounded-button border border-ink-inverse/35 bg-ink-inverse/10 px-6 py-3 font-bold text-ink-inverse backdrop-blur-sm hover:bg-ink-inverse/20">Appeler le {entreprise.telephones.urgence.display}</LienTelephone>
           </div>
         </div>

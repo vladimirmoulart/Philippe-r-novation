@@ -4,7 +4,7 @@ import type { ButtonHTMLAttributes, ReactNode } from "react";
 type Variante = "primaire" | "secondaire" | "sombre";
 
 const variantes: Record<Variante, string> = {
-  primaire: "bg-brand text-ink-inverse hover:bg-brand-hover",
+  primaire: "bg-brand text-on-brand hover:bg-brand-hover",
   secondaire: "border border-brand bg-surface text-brand hover:bg-brand-subtle",
   sombre: "bg-surface-dark text-ink-inverse hover:bg-ink",
 };

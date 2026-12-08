@@ -21,10 +21,12 @@ Pour la phase 1, les typographies Montserrat et Roboto sont conservées via `nex
 |---|---:|---|
 | Police de titres | Montserrat variable 600–800 | Roofix ; fichier WOFF2 latin stocké dans `app/fonts/` et chargé par `next/font/local`. |
 | Police de texte | Roboto variable 400–700 | Roofix ; fichier WOFF2 latin stocké dans `app/fonts/` et chargé par `next/font/local`. |
-| `brand` | `#d63a00` | Orange unique du site, proche de l’identité historique et compatible AA avec du texte blanc. |
-| `brand-hover` | `#9f3000` | Orange de survol accessible. |
-| `brand-subtle` | `#fffaf8` | Fond orange très clair. |
-| `accent` | `#d63a00` | Même orange que `brand`, utilisé pour les éléments décoratifs. |
+| `brand` | `#ff4a00` | Orange principal lumineux et très visible, utilisé pour les aplats, boutons et décors. |
+| `brand-hover` | `#ff4a00` | Teinte identique au repos et au survol pour conserver un orange uniforme. |
+| `brand-subtle` | `#fff7f2` | Fond orange très clair. |
+| `brand-text` | `#ff4a00` | Teinte orange unique utilisée pour les textes de marque. |
+| `on-brand` | `#ffffff` | Texte blanc sur les boutons et aplats orange. |
+| `accent` | `#ff4a00` | Même orange, utilisé sur les fonds anthracite. |
 | `ink` | `#252a31` | Gris anthracite principal. |
 | `ink-muted` | `#525866` | Gris secondaire. |
 | `surface` | `#ffffff` | Blanc observé. |
@@ -54,12 +56,12 @@ Calcul WCAG 2.1 mis à jour le 17 novembre 2026 :
 
 | Texte | Fond | Ratio | Résultat |
 |---|---|---:|---|
-| `#ffffff` | `#d63a00` | 4,70:1 | AA, y compris texte normal. |
-| `#ffffff` | `#9f3000` | 7,25:1 | AAA. |
+| `#ffffff` | `#ff4a00` | 3,37:1 | AA pour les textes de grande taille et les composants graphiques. |
+| `#ffffff` | `#ff4a00` | 3,37:1 | AA pour les textes de grande taille et les composants graphiques. |
 | `#252a31` | `#ffffff` | 14,44:1 | AAA. |
 | `#525866` | `#ffffff` | 7,13:1 | AAA. |
 | `#ffffff` | `#3d424a` | 10,11:1 | AAA. |
-| `#d63a00` | `#fffaf8` | 4,54:1 | AA, y compris texte normal. |
+| `#ff4a00` | `#fff7f2` | 3,18:1 | AA pour les textes de grande taille et les composants graphiques. |
 | `#175cd3` | `#ffffff` | 5,99:1 | AA pour l’indicateur de focus. |
 | `#252a31` | `#f3f4f6` | 13,12:1 | AAA. |
 

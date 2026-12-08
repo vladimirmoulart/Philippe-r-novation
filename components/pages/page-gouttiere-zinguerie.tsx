@@ -39,7 +39,7 @@ export function PageGouttiereZinguerie() {
         <div className="mx-auto flex max-w-content justify-center px-4 py-3 sm:px-6 lg:px-8">
           <div className="flex max-w-full items-center gap-1 overflow-x-auto rounded-full bg-surface-dark p-1.5 shadow-raised">
             {[["Problèmes", "#problemes-gouttiere"], ["Prestations", "#prestations-gouttiere"], ["Déroulement", "#deroulement-gouttiere"]].map(([label, href]) => (
-              <a key={href} href={href} className="inline-flex min-h-10 shrink-0 items-center rounded-full px-4 py-2 text-sm font-bold text-ink-inverse transition-colors hover:bg-brand focus-visible:bg-brand sm:px-6">{label}</a>
+              <a key={href} href={href} className="inline-flex min-h-10 shrink-0 items-center rounded-full px-4 py-2 text-sm font-bold text-ink-inverse transition-colors hover:bg-brand hover:text-on-brand focus-visible:bg-brand focus-visible:text-on-brand sm:px-6">{label}</a>
             ))}
           </div>
         </div>

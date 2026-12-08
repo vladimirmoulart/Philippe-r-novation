@@ -53,7 +53,7 @@ export default function APropos() {
             { titre: "Définir l’intervention", texte: "Le devis décrit les travaux retenus après les vérifications nécessaires." },
           ].map((etape, index) => (
             <li key={etape.titre} className="relative grid grid-cols-[2.75rem_1fr] gap-4 rounded-card bg-surface p-5 md:block md:rounded-none md:bg-transparent md:px-6 md:py-0 md:text-center">
-              <span className="relative z-10 grid h-10 w-10 place-items-center rounded-full bg-brand font-display text-xs font-extrabold text-ink-inverse shadow-card md:mx-auto md:mb-5">{String(index + 1).padStart(2, "0")}</span>
+              <span className="relative z-10 grid h-10 w-10 place-items-center rounded-full bg-brand font-display text-xs font-extrabold text-on-brand shadow-card md:mx-auto md:mb-5">{String(index + 1).padStart(2, "0")}</span>
               <div>
                 <h3 className="mb-2 text-lg">{etape.titre}</h3>
                 <p className="text-sm leading-6 text-ink-muted">{etape.texte}</p>

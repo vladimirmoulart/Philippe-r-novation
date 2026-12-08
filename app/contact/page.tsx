@@ -67,7 +67,7 @@ export default function Contact() {
         <div className="grid overflow-hidden rounded-card border border-border bg-surface shadow-card lg:grid-cols-2">
           <div className="relative flex min-h-96 flex-col justify-end overflow-hidden bg-surface-dark p-8 text-ink-inverse sm:p-12">
             <div className="absolute -right-12 -top-12 h-64 w-64 rounded-full border border-ink-inverse/15" aria-hidden="true" />
-            <div className="absolute right-16 top-16 grid h-20 w-20 place-items-center rounded-full bg-brand text-3xl shadow-raised" aria-hidden="true">⌖</div>
+            <div className="absolute right-16 top-16 grid h-20 w-20 place-items-center rounded-full bg-brand text-3xl text-on-brand shadow-raised" aria-hidden="true">⌖</div>
             <div className="relative z-10">
               <p className="mb-3 text-sm font-extrabold text-brand">Rochegude</p>
               <h2 className="mb-4 text-[var(--font-size-h3)]">{adresse}</h2>
@@ -81,7 +81,7 @@ export default function Contact() {
             <FormulaireContact />
           </div>
         </div>
-        <div className="mt-8 flex flex-col items-start justify-between gap-5 rounded-card bg-brand p-6 text-ink-inverse sm:flex-row sm:items-center sm:p-8">
+        <div className="mt-8 flex flex-col items-start justify-between gap-5 rounded-card bg-brand p-6 text-on-brand sm:flex-row sm:items-center sm:p-8">
           <div><p className="font-display text-xl font-extrabold">Vous avez déjà les détails de votre projet ?</p><p className="mt-1 text-ink-inverse/80">Décrivez les travaux et préparez vos photographies.</p></div>
           <LienDevis contexte="contact_bas" className="inline-flex min-h-11 shrink-0 items-center rounded-button bg-surface px-5 py-2.5 font-bold text-ink hover:bg-surface-muted">Demander un devis</LienDevis>
         </div>

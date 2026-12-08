@@ -23,7 +23,7 @@ export function GalerieRealisations() {
             type="button"
             aria-pressed={filtreActif === filtre}
             onClick={() => setFiltreActif(filtre)}
-            className={`min-h-11 rounded-full border px-5 py-2 text-sm font-bold transition-colors ${filtreActif === filtre ? "border-brand bg-brand text-ink-inverse" : "border-border bg-surface text-ink hover:border-brand hover:text-brand"}`}
+            className={`min-h-11 rounded-full border px-5 py-2 text-sm font-bold transition-colors ${filtreActif === filtre ? "border-brand bg-brand text-on-brand" : "border-border bg-surface text-ink hover:border-brand hover:text-brand"}`}
           >
             {filtre}
           </button>

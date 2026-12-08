@@ -60,7 +60,7 @@ export function Header() {
 
   return (
     <header className="sticky top-0 z-40 border-b border-ink-inverse/10 bg-surface-dark/95 text-ink-inverse shadow-raised backdrop-blur-xl">
-      <div className="hidden bg-brand text-ink-inverse xl:block">
+      <div className="hidden bg-brand text-on-brand xl:block">
         <div className="mx-auto flex min-h-8 max-w-content items-center justify-between gap-6 px-6 text-xs">
           <span>{entreprise.adresse.voie} — {entreprise.adresse.codePostal} {entreprise.adresse.ville}</span>
           <div className="flex items-center gap-5 whitespace-nowrap">
@@ -135,7 +135,7 @@ export function Header() {
               className="h-16 w-auto object-contain"
             />
           </div>
-          <Link href="/contact" className="flex shrink-0 items-center font-bold text-ink-inverse transition-opacity hover:opacity-90">
+          <Link href="/contact" className="flex shrink-0 items-center font-bold text-on-brand transition-opacity hover:opacity-90">
             <span className="contact-header-panel flex items-center justify-center gap-3 font-display text-xl font-extrabold">
               <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" className="h-5 w-5 shrink-0" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                 <rect x="3" y="5" width="18" height="14" rx="2" />
@@ -175,7 +175,7 @@ export function Header() {
               <Link href="/a-propos" onClick={fermer} className="text-lg font-bold">À propos</Link>
               <Link href="/avis" onClick={fermer} className="text-lg font-bold">Avis</Link>
               <Link href="/contact" onClick={fermer} className="text-lg font-bold">Contact</Link>
-              <LienDevis contexte="menu_mobile" className="inline-flex min-h-11 items-center justify-center rounded-button bg-brand px-5 py-2.5 font-bold text-ink-inverse" >Demander un devis</LienDevis>
+              <LienDevis contexte="menu_mobile" className="inline-flex min-h-11 items-center justify-center rounded-button bg-brand px-5 py-2.5 font-bold text-on-brand" >Demander un devis</LienDevis>
             </nav>
         </dialog>
     </header>

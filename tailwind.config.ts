@@ -10,6 +10,7 @@ const config: Config = {
           hover: "var(--color-brand-hover)",
           subtle: "var(--color-brand-subtle)",
         },
+        "on-brand": "var(--color-on-brand)",
         accent: "var(--color-accent)",
         ink: {
           DEFAULT: "var(--color-ink)",

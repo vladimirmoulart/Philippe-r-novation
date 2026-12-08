@@ -33,7 +33,7 @@ export default function UrgenceFuite() {
         description={
           <>
             <p className="mb-6">Une entrée d’eau peut se déplacer sous la couverture avant d’apparaître à l’intérieur. Décrivez la situation par téléphone pour organiser les vérifications nécessaires.</p>
-            <LienTelephone e164={entreprise.telephones.urgence.e164} contexte="urgence_hero" className="inline-flex min-h-12 items-center rounded-button bg-brand px-6 py-3 font-bold text-ink-inverse shadow-raised hover:bg-brand-hover">Appeler le {entreprise.telephones.urgence.display}</LienTelephone>
+            <LienTelephone e164={entreprise.telephones.urgence.e164} contexte="urgence_hero" className="inline-flex min-h-12 items-center rounded-button bg-brand px-6 py-3 font-bold text-on-brand shadow-raised hover:bg-brand-hover">Appeler le {entreprise.telephones.urgence.display}</LienTelephone>
           </>
         }
         filAriane={[{ label: "Urgence fuite de toiture" }]}

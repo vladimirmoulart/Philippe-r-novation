@@ -28,7 +28,7 @@ export default function Services() {
           <div className="rounded-card border border-ink-inverse/15 bg-ink-inverse/10 p-6 backdrop-blur-md">
             <p className="mb-2 text-sm font-bold text-ink-inverse/65">Une fuite en cours ?</p>
             <p className="mb-5 font-display text-xl font-extrabold">Accédez directement aux informations d’urgence.</p>
-            <Link href="/urgence-fuite-toiture" className="inline-flex min-h-11 items-center rounded-button bg-brand px-5 py-2.5 font-bold text-ink-inverse hover:bg-brand-hover">Urgence fuite 7 j/7</Link>
+            <Link href="/urgence-fuite-toiture" className="inline-flex min-h-11 items-center rounded-button bg-brand px-5 py-2.5 font-bold text-on-brand hover:bg-brand-hover">Urgence fuite 7 j/7</Link>
           </div>
         }
       />
@@ -94,7 +94,7 @@ export default function Services() {
                     ))}
                   </ul>
 
-                  <Link href={`/services/${univers.slug}`} className="inline-flex min-h-11 items-center rounded-button bg-brand px-5 py-2.5 font-bold text-ink-inverse hover:bg-brand-hover">Découvrir les services {univers.titre.toLocaleLowerCase("fr-FR")}</Link>
+                  <Link href={`/services/${univers.slug}`} className="inline-flex min-h-11 items-center rounded-button bg-brand px-5 py-2.5 font-bold text-on-brand hover:bg-brand-hover">Découvrir les services {univers.titre.toLocaleLowerCase("fr-FR")}</Link>
                 </div>
               </article>
             </Section>
@@ -109,7 +109,7 @@ export default function Services() {
             <h2 className="mb-4 text-ink-inverse">Décrivez simplement le problème observé</h2>
             <p className="text-lg text-ink-inverse/70">Une trace d’humidité, des tuiles déplacées, une gouttière qui déborde ou une façade marquée suffisent pour commencer l’échange. Le premier contact sert à préciser la situation.</p>
           </div>
-          <Link href="/demande-de-devis" className="inline-flex min-h-12 items-center justify-center rounded-button bg-brand px-6 py-3 font-bold text-ink-inverse hover:bg-brand-hover">Décrire mon besoin</Link>
+          <Link href="/demande-de-devis" className="inline-flex min-h-12 items-center justify-center rounded-button bg-brand px-6 py-3 font-bold text-on-brand hover:bg-brand-hover">Décrire mon besoin</Link>
         </div>
       </Section>
 

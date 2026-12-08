@@ -105,7 +105,7 @@ export function CarrouselAvis() {
           href="https://www.google.com/maps/search/?api=1&query=Philippe%20R%C3%A9novation%2089%20chemin%20de%20la%20Gravi%C3%A8re%2026790%20Rochegude"
           target="_blank"
           rel="noopener noreferrer"
-          className="inline-flex min-h-12 shrink-0 items-center justify-center rounded-button bg-brand px-5 py-3 text-center font-bold text-ink-inverse transition-colors hover:bg-brand-hover"
+          className="inline-flex min-h-12 shrink-0 items-center justify-center rounded-button bg-brand px-5 py-3 text-center font-bold text-on-brand transition-colors hover:bg-brand-hover"
         >
           Laisser un avis sur Google
         </a>

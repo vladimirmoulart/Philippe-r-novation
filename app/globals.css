@@ -3,10 +3,12 @@
 
 :root {
   /* Palette orange et gris anthracite relevée sur le site historique. */
-  --color-brand: #d63a00;
-  --color-brand-hover: #9f3000;
-  --color-brand-subtle: #fffaf8;
-  --color-accent: var(--color-brand);
+  --color-brand: #ff4a00;
+  --color-brand-hover: #ff4a00;
+  --color-brand-subtle: #fff7f2;
+  --color-brand-text: #ff4a00;
+  --color-on-brand: #ffffff;
+  --color-accent: #ff4a00;
   --color-ink: #252a31;
   --color-ink-muted: #525866;
   --color-ink-inverse: #ffffff;
@@ -39,6 +41,7 @@
   --color-brand: var(--color-brand);
   --color-brand-hover: var(--color-brand-hover);
   --color-brand-subtle: var(--color-brand-subtle);
+  --color-on-brand: var(--color-on-brand);
   --color-accent: var(--color-accent);
   --color-ink: var(--color-ink);
   --color-ink-muted: var(--color-ink-muted);
@@ -100,7 +103,18 @@ summary {
 
 ::selection {
   background: var(--color-brand);
-  color: var(--color-ink-inverse);
+  color: var(--color-on-brand);
+}
+
+/* Toutes les occurrences orange reprennent strictement la teinte de marque.
+   Les boutons et aplats orange utilisent un premier plan blanc. */
+.text-brand {
+  color: var(--color-brand-text);
+}
+
+.hover\:text-brand:hover,
+.group:hover .group-hover\:text-brand {
+  color: var(--color-brand-text);
 }
 
 .logo-header-panel,

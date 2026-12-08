@@ -45,7 +45,7 @@ export function PageToiture() {
               ["Prestations", "#prestations-toiture"],
               ["Déroulement", "#deroulement-toiture"],
             ].map(([label, href]) => (
-              <a key={href} href={href} className="inline-flex min-h-10 shrink-0 items-center rounded-full px-4 py-2 text-sm font-bold text-ink-inverse transition-colors hover:bg-brand focus-visible:bg-brand sm:px-6">{label}</a>
+              <a key={href} href={href} className="inline-flex min-h-10 shrink-0 items-center rounded-full px-4 py-2 text-sm font-bold text-ink-inverse transition-colors hover:bg-brand hover:text-on-brand focus-visible:bg-brand focus-visible:text-on-brand sm:px-6">{label}</a>
             ))}
           </div>
         </div>

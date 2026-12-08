@@ -43,7 +43,7 @@ export default function Accueil() {
             <h1 className="mb-7 max-w-4xl tracking-[-0.035em]">Couvreur à Rochegude <span className="text-accent">—</span> Urgence fuite 7 j/7</h1>
             <p className="mb-9 max-w-2xl text-[var(--font-size-lead)] text-ink-inverse/80">Toiture, gouttière, zinguerie et façade dans le secteur de Rochegude.</p>
             <div className="flex flex-wrap gap-3">
-              <LienTelephone e164={entreprise.telephones.urgence.e164} contexte="hero_accueil" className="inline-flex min-h-12 items-center rounded-button bg-brand px-6 py-3 font-bold text-ink-inverse shadow-raised transition-[transform,background-color,box-shadow] hover:-translate-y-0.5 hover:bg-brand-hover">Appeler maintenant</LienTelephone>
+              <LienTelephone e164={entreprise.telephones.urgence.e164} contexte="hero_accueil" className="inline-flex min-h-12 items-center rounded-button bg-brand px-6 py-3 font-bold text-on-brand shadow-raised transition-[transform,background-color,box-shadow] hover:-translate-y-0.5 hover:bg-brand-hover">Appeler maintenant</LienTelephone>
               <LienDevis contexte="hero_accueil" className="inline-flex min-h-12 items-center rounded-button border border-ink-inverse/35 bg-ink-inverse/10 px-6 py-3 font-bold text-ink-inverse backdrop-blur-sm transition-colors hover:bg-ink-inverse/20">Demander un devis</LienDevis>
             </div>
           </div>
@@ -93,7 +93,7 @@ export default function Accueil() {
 
       <Section>
         <div className="grid overflow-hidden rounded-card border border-border bg-surface shadow-card lg:grid-cols-[minmax(20rem,0.75fr)_minmax(0,1.25fr)]">
-          <div className="relative flex flex-col justify-between overflow-hidden bg-brand p-8 text-ink-inverse sm:p-10 lg:p-12">
+          <div className="relative flex flex-col justify-between overflow-hidden bg-brand p-8 text-on-brand sm:p-10 lg:p-12">
             <div className="absolute -left-20 -top-20 h-64 w-64 rounded-full border border-ink-inverse/15" aria-hidden="true" />
             <div className="absolute -bottom-16 -right-10 h-48 w-48 rounded-full bg-ink-inverse/10" aria-hidden="true" />
             <div className="relative z-10">
@@ -157,7 +157,7 @@ export default function Accueil() {
                   </div>
                   <h3 className="mb-3 text-3xl text-ink-inverse">{univers.titre}</h3>
                   <p className="mb-7 max-w-md text-ink-inverse/75">{univers.resume}</p>
-                  <span className="inline-flex min-h-11 w-fit items-center rounded-button bg-brand px-5 py-2.5 font-bold text-ink-inverse transition-colors group-hover:bg-brand-hover">Découvrir le thème<span className="sr-only"> {univers.titre}</span></span>
+                  <span className="inline-flex min-h-11 w-fit items-center rounded-button bg-brand px-5 py-2.5 font-bold text-on-brand transition-colors group-hover:bg-brand-hover">Découvrir le thème<span className="sr-only"> {univers.titre}</span></span>
                 </div>
               </Link>
             );
@@ -172,7 +172,7 @@ export default function Accueil() {
             <div className="grid gap-4 text-lg text-ink-inverse/75">
               {hydrofugeAccueil.paragraphes.map((paragraphe) => <p key={paragraphe}>{paragraphe}</p>)}
             </div>
-            <Link href="/services/toiture" className="mt-8 inline-flex min-h-11 items-center rounded-button bg-brand px-6 py-3 font-bold text-ink-inverse hover:bg-brand-hover">Découvrir l’entretien de toiture</Link>
+            <Link href="/services/toiture" className="mt-8 inline-flex min-h-11 items-center rounded-button bg-brand px-6 py-3 font-bold text-on-brand hover:bg-brand-hover">Découvrir l’entretien de toiture</Link>
         </div>
       </Section>
 

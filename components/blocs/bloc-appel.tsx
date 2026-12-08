@@ -11,7 +11,7 @@ export function BlocAppel() {
           <p className="mb-3 font-bold text-brand">Un projet ou une fuite de toiture ?</p>
           <h2 className="mb-5">Parlons de votre besoin</h2>
           <p className="mb-6 max-w-prose text-lg text-ink-muted">Appelez directement ou indiquez le créneau auquel vous souhaitez être rappelé.</p>
-          <LienTelephone e164={entreprise.telephones.urgence.e164} contexte="bloc_appel" className="inline-flex min-h-11 items-center rounded-button bg-brand px-5 py-2.5 font-bold text-ink-inverse no-underline hover:bg-brand-hover">
+          <LienTelephone e164={entreprise.telephones.urgence.e164} contexte="bloc_appel" className="inline-flex min-h-11 items-center rounded-button bg-brand px-5 py-2.5 font-bold text-on-brand no-underline hover:bg-brand-hover">
             Appeler le {entreprise.telephones.urgence.display}
           </LienTelephone>
         </div>
