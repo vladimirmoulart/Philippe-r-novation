@@ -113,7 +113,6 @@ export function Header() {
             )}
           </div>
           <Link href="/zones-intervention" className="rounded-button px-3 py-3 text-lg font-bold hover:bg-ink-inverse/10 2xl:px-4">Zones desservies</Link>
-          <Link href="/urgence-fuite-toiture" className="rounded-button px-4 py-3 text-lg font-bold hover:bg-ink-inverse/10">Urgence</Link>
           <Link href="/realisations" className="rounded-button px-4 py-3 text-lg font-bold hover:bg-ink-inverse/10">Réalisations</Link>
           <Link href="/a-propos" className="rounded-button px-4 py-3 text-lg font-bold hover:bg-ink-inverse/10">À propos</Link>
           <Link href="/avis" className="rounded-button px-4 py-3 text-lg font-bold hover:bg-ink-inverse/10">Avis</Link>
@@ -172,7 +171,6 @@ export function Header() {
                 </ul>
               </div>
               <Link href="/zones-intervention" onClick={fermer} className="text-lg font-bold">Zones desservies</Link>
-              <Link href="/urgence-fuite-toiture" onClick={fermer} className="text-lg font-bold text-brand">Urgence fuite 7 j/7</Link>
               <Link href="/realisations" onClick={fermer} className="text-lg font-bold">Réalisations</Link>
               <Link href="/a-propos" onClick={fermer} className="text-lg font-bold">À propos</Link>
               <Link href="/avis" onClick={fermer} className="text-lg font-bold">Avis</Link>
