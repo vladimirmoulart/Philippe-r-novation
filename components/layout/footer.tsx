@@ -1,6 +1,5 @@
 import Link from "next/link";
 import { entreprise } from "@/content/entreprise";
-import { communesDesservies } from "@/content/communes-desservies";
 import { LienEmail } from "@/components/liens/lien-email";
 import { LienTelephone } from "@/components/liens/lien-telephone";
 
@@ -55,11 +54,7 @@ export function Footer() {
       </div>
       <div className="border-t border-ink-inverse/20">
         <div className="mx-auto max-w-content px-4 py-8 sm:px-6 lg:px-8">
-          <p className="mb-4 font-bold">Communes desservies</p>
-          <ul className="columns-2 gap-x-8 text-sm leading-7 text-ink-inverse/80 sm:columns-3 lg:columns-5">
-            {communesDesservies.map((commune) => <li key={commune} className="break-inside-avoid">{commune}</li>)}
-          </ul>
-          <div className="mt-6 flex flex-col gap-2 text-sm text-ink-inverse/70 sm:flex-row sm:items-center sm:justify-between">
+          <div className="flex flex-col gap-2 text-sm text-ink-inverse/70 sm:flex-row sm:items-center sm:justify-between">
             <p>© {annee} {entreprise.nom}. Tous droits réservés.</p>
             <p>
               Site réalisé par{" "}
