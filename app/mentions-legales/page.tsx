@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Image from "next/image";
 import { entreprise } from "@/content/entreprise";
 import { LienEmail } from "@/components/liens/lien-email";
 import { LienTelephone } from "@/components/liens/lien-telephone";
@@ -63,19 +62,11 @@ export default function MentionsLegales() {
 
               <section>
                 <h2>Conception et réalisation</h2>
-                <p>Site conçu et réalisé par PC Expertise, en collaboration avec WEBLAD, Vladimir Moulart.</p>
-                <div className="flex flex-wrap items-center gap-4">
-                  <a
-                    href="https://pc-expertise.com"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex rounded-button bg-surface-dark px-4 py-3 transition-opacity hover:opacity-90"
-                    aria-label="PC Expertise — ouvrir le site dans un nouvel onglet"
-                  >
-                    <Image src="/images/logo/logo-pc-expertise.webp" alt="PC Expertise" width={600} height={115} className="h-auto w-48" />
-                  </a>
-                  <a href="https://www.weblad.fr" target="_blank" rel="noopener noreferrer" className="font-bold text-brand underline underline-offset-4">weblad.fr</a>
-                </div>
+                <p>
+                  Site conçu et réalisé par{" "}
+                  <a href="https://pc-expertise.com" target="_blank" rel="noopener noreferrer" className="font-bold text-brand underline underline-offset-4">PC Expertise</a>, en collaboration avec WEBLAD, Vladimir Moulart ({" "}
+                  <a href="https://www.weblad.fr" target="_blank" rel="noopener noreferrer" className="font-bold text-brand underline underline-offset-4">weblad.fr</a>).
+                </p>
               </section>
 
               <section>
