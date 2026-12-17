@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { entreprise } from "@/content/entreprise";
 import { LienEmail } from "@/components/liens/lien-email";
@@ -54,10 +55,20 @@ export function Footer() {
       </div>
       <div className="border-t border-ink-inverse/20">
         <div className="mx-auto max-w-content px-4 py-8 sm:px-6 lg:px-8">
-          <div className="flex flex-col gap-2 text-sm text-ink-inverse/70 sm:flex-row sm:items-center sm:justify-between">
+          <div className="flex flex-col gap-5 text-sm text-ink-inverse/70 sm:flex-row sm:items-center sm:justify-between">
             <p>© {annee} {entreprise.nom}. Tous droits réservés.</p>
-            <p>
-              Site réalisé par{" "}
+            <div className="flex flex-wrap items-center gap-x-3 gap-y-2">
+              <span>Site réalisé par</span>
+              <a
+                href="https://pc-expertise.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex rounded-button p-1 transition-opacity hover:opacity-80"
+                aria-label="PC Expertise — ouvrir le site dans un nouvel onglet"
+              >
+                <Image src="/images/logo/logo-pc-expertise.webp" alt="PC Expertise" width={600} height={115} className="h-auto w-36" />
+              </a>
+              <span>en collaboration avec</span>
               <a
                 href="https://www.weblad.fr"
                 target="_blank"
@@ -66,7 +77,7 @@ export function Footer() {
               >
                 WEBLAD
               </a>
-            </p>
+            </div>
           </div>
         </div>
       </div>

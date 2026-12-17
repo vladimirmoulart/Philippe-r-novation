@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import { entreprise } from "@/content/entreprise";
 import { LienEmail } from "@/components/liens/lien-email";
 import { LienTelephone } from "@/components/liens/lien-telephone";
@@ -62,11 +63,19 @@ export default function MentionsLegales() {
 
               <section>
                 <h2>Conception et réalisation</h2>
-                <p>
-                  Site conçu et développé par WEBLAD, Vladimir Moulart ({""}
+                <p>Site conçu et réalisé par PC Expertise, en collaboration avec WEBLAD, Vladimir Moulart.</p>
+                <div className="flex flex-wrap items-center gap-4">
+                  <a
+                    href="https://pc-expertise.com"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex rounded-button bg-surface-dark px-4 py-3 transition-opacity hover:opacity-90"
+                    aria-label="PC Expertise — ouvrir le site dans un nouvel onglet"
+                  >
+                    <Image src="/images/logo/logo-pc-expertise.webp" alt="PC Expertise" width={600} height={115} className="h-auto w-48" />
+                  </a>
                   <a href="https://www.weblad.fr" target="_blank" rel="noopener noreferrer" className="font-bold text-brand underline underline-offset-4">weblad.fr</a>
-                  ).
-                </p>
+                </div>
               </section>
 
               <section>
@@ -96,7 +105,7 @@ export default function MentionsLegales() {
 
           <aside className="rounded-card border border-border bg-surface-muted p-6 text-sm text-ink-muted">
             <p className="font-bold text-ink">Dernière mise à jour</p>
-            <p className="mt-2">21 novembre 2026</p>
+            <p className="mt-2">17 décembre 2026</p>
           </aside>
         </div>
       </Section>
