@@ -1,0 +1,602 @@
+[
+  {
+    "slug": "couvreur-rochegude",
+    "service": "Couvreur",
+    "ville": "Rochegude",
+    "cp": "26790",
+    "departement": "Drôme",
+    "trajet": "sur place",
+    "specificite_locale": "tous travaux de couverture, rénovation de tuiles canal, zinguerie, ravalement de façade et urgence fuite 7j/7",
+    "accroche": "Installé directement à Rochegude, Philippe Rénovation est votre artisan couvreur de proximité pour vos travaux de couverture, avec un contact direct sans intermédiaire."
+  },
+  {
+    "slug": "couvreur-suze-la-rousse",
+    "service": "Couvreur",
+    "ville": "Suze-la-Rousse",
+    "cp": "26790",
+    "departement": "Drôme",
+    "trajet": "6 minutes",
+    "specificite_locale": "la rénovation de toitures sur mas provençaux, maisons en pierre et domaines viticoles",
+    "accroche": "À seulement 6 minutes de Suze-la-Rousse, Philippe Rénovation assure la réfection, l'entretien et le dépannage d'urgence de votre toiture."
+  },
+  {
+    "slug": "couvreur-saint-paul-trois-chateaux",
+    "service": "Couvreur",
+    "ville": "Saint-Paul-Trois-Châteaux",
+    "cp": "26130",
+    "departement": "Drôme",
+    "trajet": "12 minutes",
+    "specificite_locale": "la rénovation de toitures en tuiles anciennes dans le centre historique et l'étanchéité des pavillons face au Mistral",
+    "accroche": "À 12 minutes de Saint-Paul-Trois-Châteaux, Philippe Rénovation intervient pour vos travaux de couverture, gouttières zinc et façade."
+  },
+  {
+    "slug": "couvreur-bouchet",
+    "service": "Couvreur",
+    "ville": "Bouchet",
+    "cp": "26790",
+    "departement": "Drôme",
+    "trajet": "8 minutes",
+    "specificite_locale": "le remaniement de tuiles canal, le nettoyage basse pression et le traitement hydrofuge",
+    "accroche": "Voisin de Bouchet, Philippe Rénovation se déplace dans le secteur pour diagnostiquer et rénover votre couverture."
+  },
+  {
+    "slug": "couvreur-tulette",
+    "service": "Couvreur",
+    "ville": "Tulette",
+    "cp": "26790",
+    "departement": "Drôme",
+    "trajet": "10 minutes",
+    "specificite_locale": "la réfection de couverture provençale, la pose de gouttières métalliques et la peinture de façade",
+    "accroche": "À 10 minutes de Tulette, présentez vos travaux de toiture, zinguerie et ravalement à un artisan installé localement."
+  },
+  {
+    "slug": "couvreur-saint-restitut",
+    "service": "Couvreur",
+    "ville": "Saint-Restitut",
+    "cp": "26130",
+    "departement": "Drôme",
+    "trajet": "11 minutes",
+    "specificite_locale": "la restauration de toitures sur maisons en pierre blanche et l'étanchéité des points singuliers",
+    "accroche": "À 11 minutes de Saint-Restitut, Philippe Rénovation réalise vos travaux de couverture dans le respect du bâti ancien."
+  },
+  {
+    "slug": "couvreur-la-baume-de-transit",
+    "service": "Couvreur",
+    "ville": "La Baume-de-Transit",
+    "cp": "26790",
+    "departement": "Drôme",
+    "trajet": "10 minutes",
+    "specificite_locale": "le remplacement de tuiles endommagées, la zinguerie sur mesure et le nettoyage de façade",
+    "accroche": "Votre artisan couvreur à 10 minutes de La Baume-de-Transit pour vos réparations, rénovations et urgences fuites."
+  },
+  {
+    "slug": "couvreur-solerieux",
+    "service": "Couvreur",
+    "ville": "Solérieux",
+    "cp": "26130",
+    "departement": "Drôme",
+    "trajet": "10 minutes",
+    "specificite_locale": "l'entretien de toitures traditionnelles, le scellement de faîtage et l'imperméabilisation",
+    "accroche": "Philippe Rénovation se déplace en 10 minutes à Solérieux pour entretenir et sécuriser votre toiture."
+  },
+  {
+    "slug": "couvreur-pierrelatte",
+    "service": "Couvreur",
+    "ville": "Pierrelatte",
+    "cp": "26700",
+    "departement": "Drôme",
+    "trajet": "18 minutes",
+    "specificite_locale": "la réfection complète de toiture sur maisons individuelles, la pose de gouttières et la recherche de fuite",
+    "accroche": "À 18 minutes de Pierrelatte, Philippe Rénovation vous accompagne avec un devis détaillé et un interlocuteur unique."
+  },
+  {
+    "slug": "couvreur-clansayes",
+    "service": "Couvreur",
+    "ville": "Clansayes",
+    "cp": "26130",
+    "departement": "Drôme",
+    "trajet": "16 minutes",
+    "specificite_locale": "la consolidation de couvertures exposées au vent, le remaniement de tuiles et le démoussage",
+    "accroche": "Philippe Rénovation intervient à Clansayes pour l’entretien et la protection de votre toit."
+  },
+  {
+    "slug": "couvreur-la-garde-adhemar",
+    "service": "Couvreur",
+    "ville": "La Garde-Adhémar",
+    "cp": "26700",
+    "departement": "Drôme",
+    "trajet": "18 minutes",
+    "specificite_locale": "la rénovation de toitures en tuiles anciennes respectant le cachet architectural du village",
+    "accroche": "Artisan couvreur à proximité de La Garde-Adhémar pour vos travaux de couverture, zinguerie et façade."
+  },
+  {
+    "slug": "couvreur-montsegur-sur-lauzon",
+    "service": "Couvreur",
+    "ville": "Montségur-sur-Lauzon",
+    "cp": "26130",
+    "departement": "Drôme",
+    "trajet": "14 minutes",
+    "specificite_locale": "la rénovation de toitures sur villas et maisons de village, l'évacuation pluviale et l'hydrofuge",
+    "accroche": "À 14 minutes de Montségur-sur-Lauzon, Philippe Rénovation assure la pérennité de votre couverture."
+  },
+  {
+    "slug": "couvreur-chamaret",
+    "service": "Couvreur",
+    "ville": "Chamaret",
+    "cp": "26230",
+    "departement": "Drôme",
+    "trajet": "16 minutes",
+    "specificite_locale": "la réfection de couverture, l'habillage de rives et le ravalement de façade",
+    "accroche": "Philippe Rénovation intervient à Chamaret pour tous vos projets de toiture, zinguerie et peinture extérieure."
+  },
+  {
+    "slug": "couvreur-chantemerle-les-grignan",
+    "service": "Couvreur",
+    "ville": "Chantemerle-lès-Grignan",
+    "cp": "26230",
+    "departement": "Drôme",
+    "trajet": "18 minutes",
+    "specificite_locale": "le remaniement de tuiles canal, la pose de gouttières zinc et la réparation d'infiltrations",
+    "accroche": "Votre artisan couvreur près de Chantemerle-lès-Grignan pour vos rénovations et dépannages 7j/7."
+  },
+  {
+    "slug": "couvreur-grignan",
+    "service": "Couvreur",
+    "ville": "Grignan",
+    "cp": "26230",
+    "departement": "Drôme",
+    "trajet": "20 minutes",
+    "specificite_locale": "la restauration de toitures en tuiles vieillies, l'étanchéité de cheminées et le respect du patrimoine",
+    "accroche": "À 20 minutes de Grignan, Philippe Rénovation met son savoir-faire artisanal au service de votre habitation."
+  },
+  {
+    "slug": "couvreur-valaurie",
+    "service": "Couvreur",
+    "ville": "Valaurie",
+    "cp": "26230",
+    "departement": "Drôme",
+    "trajet": "20 minutes",
+    "specificite_locale": "le remplacement de tuiles cassées, la zinguerie et le traitement protecteur de couverture",
+    "accroche": "Philippe Rénovation se déplace à Valaurie pour l'entretien, le nettoyage et la réfection de votre toit."
+  },
+  {
+    "slug": "couvreur-donzere",
+    "service": "Couvreur",
+    "ville": "Donzère",
+    "cp": "26290",
+    "departement": "Drôme",
+    "trajet": "24 minutes",
+    "specificite_locale": "la réfection de couverture sur pavillons, le démoussage et la pose de descentes d'eaux pluviales",
+    "accroche": "À 24 minutes de Donzère, faites appel à Philippe Rénovation pour un diagnostic précis de votre toiture."
+  },
+  {
+    "slug": "couvreur-les-granges-gontardes",
+    "service": "Couvreur",
+    "ville": "Les Granges-Gontardes",
+    "cp": "26290",
+    "departement": "Drôme",
+    "trajet": "22 minutes",
+    "specificite_locale": "l'entretien de toitures résidentielles, la recherche de fuite et la peinture de façade",
+    "accroche": "Philippe Rénovation accompagne les propriétaires des Granges-Gontardes pour protéger durablement leur maison."
+  },
+  {
+    "slug": "couvreur-nyons",
+    "service": "Couvreur",
+    "ville": "Nyons",
+    "cp": "26110",
+    "departement": "Drôme",
+    "trajet": "32 minutes",
+    "specificite_locale": "la rénovation de toitures provençales, la peinture sur tuiles et le ravalement de façade",
+    "accroche": "Déjà intervenu sur des chantiers à Nyons, Philippe Rénovation réalise vos travaux de couverture et façade."
+  },
+  {
+    "slug": "couvreur-montelimar",
+    "service": "Couvreur",
+    "ville": "Montélimar",
+    "cp": "26200",
+    "departement": "Drôme",
+    "trajet": "30 minutes",
+    "specificite_locale": "la réfection complète de toiture, l'étanchéité, la zinguerie et la rénovation de façades",
+    "accroche": "Philippe Rénovation intervient jusqu'à Montélimar pour vos projets de couverture et dépannage urgence fuite."
+  },
+  {
+    "slug": "couvreur-bollene",
+    "service": "Couvreur",
+    "ville": "Bollène",
+    "cp": "84500",
+    "departement": "Vaucluse",
+    "trajet": "7 minutes",
+    "specificite_locale": "la rénovation de toitures, le ravalement et la peinture de façade, la zinguerie et l'urgence fuite",
+    "accroche": "À seulement 7 minutes de Bollène, Philippe Rénovation intervient sur le secteur bollénois pour vos travaux de couverture, zinguerie et façade."
+  },
+  {
+    "slug": "couvreur-uchaux",
+    "service": "Couvreur",
+    "ville": "Uchaux",
+    "cp": "84100",
+    "departement": "Vaucluse",
+    "trajet": "8 minutes",
+    "specificite_locale": "le nettoyage de toitures en milieu boisé (aiguilles de pins, mousses), le démoussage et la réparation",
+    "accroche": "Voisin immédiat d'Uchaux, Philippe Rénovation se déplace en 8 minutes pour entretenir et rénover votre couverture."
+  },
+  {
+    "slug": "couvreur-lagarde-pareol",
+    "service": "Couvreur",
+    "ville": "Lagarde-Paréol",
+    "cp": "84290",
+    "departement": "Vaucluse",
+    "trajet": "6 minutes",
+    "specificite_locale": "la consolidation de toitures face au Mistral, le remaniement de tuiles canal et l'étanchéité",
+    "accroche": "À 6 minutes de Lagarde-Paréol, votre artisan couvreur Philippe Rénovation assure la protection de votre habitation."
+  },
+  {
+    "slug": "couvreur-sainte-cecile-les-vignes",
+    "service": "Couvreur",
+    "ville": "Sainte-Cécile-les-Vignes",
+    "cp": "84290",
+    "departement": "Vaucluse",
+    "trajet": "8 minutes",
+    "specificite_locale": "la rénovation de toitures en tuiles canal sur maisons de village, mas et domaines viticoles",
+    "accroche": "À 8 minutes de Sainte-Cécile-les-Vignes, Philippe Rénovation réalise vos travaux de toiture, gouttières et façade."
+  },
+  {
+    "slug": "couvreur-mondragon",
+    "service": "Couvreur",
+    "ville": "Mondragon",
+    "cp": "84430",
+    "departement": "Vaucluse",
+    "trajet": "10 minutes",
+    "specificite_locale": "la réparation de couverture après intempéries, le scellement de faîtage et le traitement hydrofuge",
+    "accroche": "À 10 minutes de Mondragon, Philippe Rénovation intervient pour vos dépannages et rénovations de toit."
+  },
+  {
+    "slug": "couvreur-mornas",
+    "service": "Couvreur",
+    "ville": "Mornas",
+    "cp": "84550",
+    "departement": "Vaucluse",
+    "trajet": "12 minutes",
+    "specificite_locale": "la réfection de toitures en pente, la pose de gouttières métalliques et le nettoyage de façade",
+    "accroche": "Votre artisan couvreur à 12 minutes de Mornas pour tous travaux de couverture, zinguerie et ravalement."
+  },
+  {
+    "slug": "couvreur-serignan-du-comtat",
+    "service": "Couvreur",
+    "ville": "Sérignan-du-Comtat",
+    "cp": "84830",
+    "departement": "Vaucluse",
+    "trajet": "12 minutes",
+    "specificite_locale": "le remaniement de tuiles anciennes, l'habillage de planches de rive et le démoussage",
+    "accroche": "À 12 minutes de Sérignan-du-Comtat, Philippe Rénovation prend soin de votre toiture et de vos façades."
+  },
+  {
+    "slug": "couvreur-lapalud",
+    "service": "Couvreur",
+    "ville": "Lapalud",
+    "cp": "84840",
+    "departement": "Vaucluse",
+    "trajet": "14 minutes",
+    "specificite_locale": "la pose de tuiles mécaniques ou canal, le remplacement de gouttières et la recherche de fuite",
+    "accroche": "À 14 minutes de Lapalud, Philippe Rénovation vous propose un contact direct sans intermédiaire et un devis détaillé."
+  },
+  {
+    "slug": "couvreur-piolenc",
+    "service": "Couvreur",
+    "ville": "Piolenc",
+    "cp": "84420",
+    "departement": "Vaucluse",
+    "trajet": "14 minutes",
+    "specificite_locale": "la rénovation de couverture, la peinture extérieure et l'étanchéité autour des cheminées",
+    "accroche": "Vous habitez Piolenc ? Philippe Rénovation intervient en 14 minutes pour diagnostiquer et rénover votre toit."
+  },
+  {
+    "slug": "couvreur-camaret-sur-aigues",
+    "service": "Couvreur",
+    "ville": "Camaret-sur-Aigues",
+    "cp": "84850",
+    "departement": "Vaucluse",
+    "trajet": "15 minutes",
+    "specificite_locale": "la réfection de toitures résidentielles, le nettoyage basse pression et le ravalement de façade",
+    "accroche": "À 15 minutes de Camaret-sur-Aigues, confiez votre toiture et vos murs extérieurs à un artisan local."
+  },
+  {
+    "slug": "couvreur-travaillan",
+    "service": "Couvreur",
+    "ville": "Travaillan",
+    "cp": "84850",
+    "departement": "Vaucluse",
+    "trajet": "15 minutes",
+    "specificite_locale": "l'entretien de toitures sur villas et mas, la zinguerie et le traitement hydrofuge",
+    "accroche": "Philippe Rénovation se déplace en 15 minutes à Travaillan pour vos travaux de couverture et d'étanchéité."
+  },
+  {
+    "slug": "couvreur-cairanne",
+    "service": "Couvreur",
+    "ville": "Cairanne",
+    "cp": "84290",
+    "departement": "Vaucluse",
+    "trajet": "15 minutes",
+    "specificite_locale": "la restauration de couvertures anciennes en coteaux, le remaniement de tuiles et la zinguerie",
+    "accroche": "À 15 minutes de Cairanne, Philippe Rénovation assure la rénovation et l'entretien durable de votre toit."
+  },
+  {
+    "slug": "couvreur-orange",
+    "service": "Couvreur",
+    "ville": "Orange",
+    "cp": "84100",
+    "departement": "Vaucluse",
+    "trajet": "18 minutes",
+    "specificite_locale": "la rénovation de toitures provençales, le ravalement de façade et le dépannage fuite 7j/7",
+    "accroche": "À 18 minutes d'Orange, Philippe Rénovation intervient sur tout le secteur orangeois pour vos travaux de toiture et façade."
+  },
+  {
+    "slug": "couvreur-visan",
+    "service": "Couvreur",
+    "ville": "Visan",
+    "cp": "84820",
+    "departement": "Vaucluse",
+    "trajet": "16 minutes",
+    "specificite_locale": "la réfection de couverture en tuiles canal, le nettoyage de façade et la pose de gouttières",
+    "accroche": "Philippe Rénovation accompagne les propriétaires à Visan pour tous leurs projets de rénovation extérieure."
+  },
+  {
+    "slug": "couvreur-rasteau",
+    "service": "Couvreur",
+    "ville": "Rasteau",
+    "cp": "84110",
+    "departement": "Vaucluse",
+    "trajet": "19 minutes",
+    "specificite_locale": "le remaniement de tuiles anciennes, l'étanchéité des points singuliers et le démoussage",
+    "accroche": "À 19 minutes de Rasteau, Philippe Rénovation étudie vos besoins de rénovation et d’entretien de toiture."
+  },
+  {
+    "slug": "couvreur-jonquieres",
+    "service": "Couvreur",
+    "ville": "Jonquières",
+    "cp": "84150",
+    "departement": "Vaucluse",
+    "trajet": "20 minutes",
+    "specificite_locale": "la pose de tuiles terre cuite, le traitement anti-mousse et la peinture de façade",
+    "accroche": "À 20 minutes de Jonquières, Philippe Rénovation réalise vos travaux de couverture, zinguerie et ravalement."
+  },
+  {
+    "slug": "couvreur-valreas",
+    "service": "Couvreur",
+    "ville": "Valréas",
+    "cp": "84600",
+    "departement": "Vaucluse",
+    "trajet": "22 minutes",
+    "specificite_locale": "la rénovation complète de toiture dans l'Enclave des Papes, la zinguerie et le nettoyage",
+    "accroche": "Philippe Rénovation se déplace à Valréas pour diagnostiquer, réparer et rénover votre couverture."
+  },
+  {
+    "slug": "couvreur-vaison-la-romaine",
+    "service": "Couvreur",
+    "ville": "Vaison-la-Romaine",
+    "cp": "84110",
+    "departement": "Vaucluse",
+    "trajet": "25 minutes",
+    "specificite_locale": "la restauration de toitures en tuiles canal, l'étanchéité et le ravalement de façade",
+    "accroche": "À 25 minutes de Vaison-la-Romaine, Philippe Rénovation met son expertise artisanale au service de votre toit."
+  },
+  {
+    "slug": "couvreur-courthezon",
+    "service": "Couvreur",
+    "ville": "Courthézon",
+    "cp": "84350",
+    "departement": "Vaucluse",
+    "trajet": "24 minutes",
+    "specificite_locale": "la réfection de couverture, la pose de descentes pluviales et la peinture extérieure",
+    "accroche": "Philippe Rénovation intervient à Courthézon pour vos chantiers de toiture, gouttières et façade."
+  },
+  {
+    "slug": "couvreur-caderousse",
+    "service": "Couvreur",
+    "ville": "Caderousse",
+    "cp": "84860",
+    "departement": "Vaucluse",
+    "trajet": "23 minutes",
+    "specificite_locale": "la rénovation de toitures traditionnelles, le remplacement de tuiles et la recherche de fuite",
+    "accroche": "Votre artisan couvreur près de Caderousse pour la réparation, le nettoyage et la réfection de votre toiture."
+  },
+  {
+    "slug": "couvreur-pont-saint-esprit",
+    "service": "Couvreur",
+    "ville": "Pont-Saint-Esprit",
+    "cp": "30130",
+    "departement": "Gard",
+    "trajet": "18 minutes",
+    "specificite_locale": "la rénovation de toitures anciennes, le remaniement de tuiles canal et la zinguerie dans le Gard rhodanien",
+    "accroche": "À 18 minutes de Pont-Saint-Esprit, Philippe Rénovation intervient pour vos travaux de couverture, façade et urgence fuite."
+  },
+  {
+    "slug": "couvreur-saint-paulet-de-caisson",
+    "service": "Couvreur",
+    "ville": "Saint-Paulet-de-Caisson",
+    "cp": "30130",
+    "departement": "Gard",
+    "trajet": "21 minutes",
+    "specificite_locale": "l'entretien de toitures exposées au Mistral, le remplacement de faîtages et le démoussage",
+    "accroche": "Philippe Rénovation se déplace à Saint-Paulet-de-Caisson pour la réparation et la rénovation de votre couverture."
+  },
+  {
+    "slug": "couvreur-saint-alexandre",
+    "service": "Couvreur",
+    "ville": "Saint-Alexandre",
+    "cp": "30130",
+    "departement": "Gard",
+    "trajet": "21 minutes",
+    "specificite_locale": "la réfection de couverture sur mas et pavillons, le nettoyage basse pression et la zinguerie",
+    "accroche": "À 21 minutes de Saint-Alexandre, Philippe Rénovation accompagne vos projets de toiture et de façade."
+  },
+  {
+    "slug": "couvreur-carsan",
+    "service": "Couvreur",
+    "ville": "Carsan",
+    "cp": "30130",
+    "departement": "Gard",
+    "trajet": "23 minutes",
+    "specificite_locale": "le remplacement de tuiles cassées, la pose de gouttières métalliques et l'étanchéité",
+    "accroche": "Besoin d'un couvreur à Carsan ? Demandez un devis et échangez directement avec Philippe Rénovation, sans intermédiaire."
+  },
+  {
+    "slug": "couvreur-saint-etienne-des-sorts",
+    "service": "Couvreur",
+    "ville": "Saint-Étienne-des-Sorts",
+    "cp": "30200",
+    "departement": "Gard",
+    "trajet": "22 minutes",
+    "specificite_locale": "la rénovation de toitures provençales en bordure du Rhône et la peinture de façade",
+    "accroche": "Philippe Rénovation intervient à Saint-Étienne-des-Sorts pour entretenir et rénover durablement votre toit."
+  },
+  {
+    "slug": "couvreur-venejan",
+    "service": "Couvreur",
+    "ville": "Vénéjan",
+    "cp": "30200",
+    "departement": "Gard",
+    "trajet": "25 minutes",
+    "specificite_locale": "la restauration de toitures en tuiles anciennes et l'application de traitement hydrofuge",
+    "accroche": "Artisan couvreur-zingueur intervenant à Vénéjan pour vos travaux de couverture et mise hors d'eau."
+  },
+  {
+    "slug": "couvreur-saint-nazaire",
+    "service": "Couvreur",
+    "ville": "Saint-Nazaire",
+    "cp": "30200",
+    "departement": "Gard",
+    "trajet": "26 minutes",
+    "specificite_locale": "la pose de gouttières zinc, le nettoyage de toiture et la recherche d'infiltrations",
+    "accroche": "À 26 minutes de Saint-Nazaire, Philippe Rénovation assure la réparation et l'entretien de votre couverture."
+  },
+  {
+    "slug": "couvreur-bagnols-sur-ceze",
+    "service": "Couvreur",
+    "ville": "Bagnols-sur-Cèze",
+    "cp": "30200",
+    "departement": "Gard",
+    "trajet": "28 minutes",
+    "specificite_locale": "la réfection complète de toiture, le ravalement de façade et le dépannage fuite 7j/7",
+    "accroche": "Philippe Rénovation se déplace à Bagnols-sur-Cèze pour tous vos travaux de couverture, zinguerie et façade."
+  },
+  {
+    "slug": "couvreur-chusclan",
+    "service": "Couvreur",
+    "ville": "Chusclan",
+    "cp": "30200",
+    "departement": "Gard",
+    "trajet": "28 minutes",
+    "specificite_locale": "la rénovation de couvertures sur maisons en pierre, domaines viticoles et villas",
+    "accroche": "Votre artisan couvreur près de Chusclan pour la réfection, le nettoyage et la peinture de votre habitation."
+  },
+  {
+    "slug": "couvreur-codolet",
+    "service": "Couvreur",
+    "ville": "Codolet",
+    "cp": "30200",
+    "departement": "Gard",
+    "trajet": "29 minutes",
+    "specificite_locale": "la réparation de toitures après intempéries, le scellement de faîtage et le démoussage",
+    "accroche": "Philippe Rénovation intervient à Codolet pour l'entretien et la sécurisation de votre toiture."
+  },
+  {
+    "slug": "couvreur-orsan",
+    "service": "Couvreur",
+    "ville": "Orsan",
+    "cp": "30200",
+    "departement": "Gard",
+    "trajet": "29 minutes",
+    "specificite_locale": "le nettoyage basse pression, le traitement hydrofuge des tuiles et la zinguerie",
+    "accroche": "À Orsan, Philippe Rénovation examine vos besoins concernant la toiture, la zinguerie et la façade."
+  },
+  {
+    "slug": "couvreur-saint-gervais",
+    "service": "Couvreur",
+    "ville": "Saint-Gervais",
+    "cp": "30200",
+    "departement": "Gard",
+    "trajet": "29 minutes",
+    "specificite_locale": "le remaniement de tuiles canal, la pose de rives et le ravalement de façade",
+    "accroche": "Philippe Rénovation réalise vos travaux de couverture et d'entretien extérieur à Saint-Gervais."
+  },
+  {
+    "slug": "couvreur-sabran",
+    "service": "Couvreur",
+    "ville": "Sabran",
+    "cp": "30200",
+    "departement": "Gard",
+    "trajet": "30 minutes",
+    "specificite_locale": "la rénovation de toitures sur hameaux et maisons anciennes et l'étanchéité des points sensibles",
+    "accroche": "Artisan couvreur intervenant sur les hameaux de Sabran pour vos réparations et rénovations de toit."
+  },
+  {
+    "slug": "couvreur-laudun-l-ardoise",
+    "service": "Couvreur",
+    "ville": "Laudun-l'Ardoise",
+    "cp": "30290",
+    "departement": "Gard",
+    "trajet": "30 minutes",
+    "specificite_locale": "la rénovation de toitures résidentielles, le remplacement de gouttières et la peinture de façade",
+    "accroche": "Philippe Rénovation accompagne les particuliers de Laudun-l'Ardoise avec un devis détaillé pour leurs travaux de couverture et de façade."
+  },
+  {
+    "slug": "couvreur-tresques",
+    "service": "Couvreur",
+    "ville": "Tresques",
+    "cp": "30330",
+    "departement": "Gard",
+    "trajet": "32 minutes",
+    "specificite_locale": "la réfection de toitures en tuiles terre cuite, l'habillage de bandeaux et le démoussage",
+    "accroche": "Philippe Rénovation se déplace à Tresques pour diagnostiquer et rénover votre couverture."
+  },
+  {
+    "slug": "couvreur-connaux",
+    "service": "Couvreur",
+    "ville": "Connaux",
+    "cp": "30330",
+    "departement": "Gard",
+    "trajet": "32 minutes",
+    "specificite_locale": "la pose de tuiles mécaniques ou canal, le nettoyage de façade et les descentes pluviales",
+    "accroche": "Besoin d'un devis toiture à Connaux ? Présentez votre projet directement à Philippe Rénovation."
+  },
+  {
+    "slug": "couvreur-saint-julien-de-peyrolas",
+    "service": "Couvreur",
+    "ville": "Saint-Julien-de-Peyrolas",
+    "cp": "30760",
+    "departement": "Gard",
+    "trajet": "25 minutes",
+    "specificite_locale": "la consolidation de toitures face au vent, le remaniement de tuiles et la zinguerie",
+    "accroche": "À 25 minutes de Saint-Julien-de-Peyrolas, Philippe Rénovation assure tous vos travaux de couverture."
+  },
+  {
+    "slug": "couvreur-salazac",
+    "service": "Couvreur",
+    "ville": "Salazac",
+    "cp": "30760",
+    "departement": "Gard",
+    "trajet": "27 minutes",
+    "specificite_locale": "l'entretien de toitures traditionnelles, le nettoyage hydrofuge et la réparation de fuites",
+    "accroche": "Philippe Rénovation accompagne les propriétaires à Salazac pour la protection de leur habitation."
+  },
+  {
+    "slug": "couvreur-roquemaure",
+    "service": "Couvreur",
+    "ville": "Roquemaure",
+    "cp": "30150",
+    "departement": "Gard",
+    "trajet": "28 minutes",
+    "specificite_locale": "la réfection de toitures provençales, le ravalement de façade et la pose de gouttières",
+    "accroche": "Philippe Rénovation intervient à Roquemaure pour vos travaux de couverture, zinguerie et peinture extérieure."
+  },
+  {
+    "slug": "couvreur-saint-laurent-des-arbres",
+    "service": "Couvreur",
+    "ville": "Saint-Laurent-des-Arbres",
+    "cp": "30126",
+    "departement": "Gard",
+    "trajet": "30 minutes",
+    "specificite_locale": "la restauration de toitures anciennes, le remplacement de tuiles et l'étanchéité",
+    "accroche": "Votre artisan couvreur près de Saint-Laurent-des-Arbres pour la rénovation et l'entretien de votre toit."
+  }
+]

@@ -20,7 +20,9 @@ Décision : solution sans cookie, à choisir précisément en phase 6. Une abstr
 
 Marque : « Philippe Rénovation ».
 
-Décision du 1er décembre 2026 : aucune page ville n’est publiée tant qu’un contenu local vérifié et au moins un élément concret propre à chaque commune ne sont pas disponibles. Les communes desservies restent affichées en texte simple dans le pied de page.
+Décision révisée le 17 décembre 2026 : publication de 60 pages locales à partir du fichier de données fourni par le client, réparties à parts égales entre la Drôme, le Vaucluse et le Gard. Chaque page reprend l’accroche, le temps de trajet et la spécificité locale transmis pour la commune, avec une URL canonique courte au format `/couvreur-ville`.
+
+Les pages sont rassemblées dans `/zones-intervention` et reliées entre elles par département. Les affirmations locales et temps de trajet proviennent du fichier fourni le 17 décembre 2026 et n’ont pas été vérifiés indépendamment.
 
 ## 5. Regroupement des services — décision révisée
 

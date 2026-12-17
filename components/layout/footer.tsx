@@ -38,6 +38,7 @@ export function Footer() {
           <p className="mb-3 font-display text-lg font-bold">Découvrir</p>
           <ul className="grid gap-2">
             <li><Link href="/services" className="underline-offset-4 hover:underline">Nos services</Link></li>
+            <li><Link href="/zones-intervention" className="underline-offset-4 hover:underline">Zones d’intervention</Link></li>
             <li><Link href="/realisations" className="underline-offset-4 hover:underline">Réalisations</Link></li>
             <li><Link href="/a-propos" className="underline-offset-4 hover:underline">À propos</Link></li>
             <li><Link href="/avis" className="underline-offset-4 hover:underline">Avis</Link></li>

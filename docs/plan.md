@@ -10,7 +10,8 @@
 - `/services/facade` — ravalement, nettoyage et protection sur une page unique.
 
 Les 10 métiers retenus restent des données structurées et des sections éditoriales, sans route individuelle.
-- Les pages ville sont retirées de la cible actuelle. Les communes desservies restent présentées en texte simple, sans route locale dédiée.
+- `/zones-intervention` — index des 60 communes fournies, regroupées par département.
+- 60 pages locales canoniques au format `/couvreur-ville`, générées depuis `content/villes.json`.
 - `/realisations`.
 - `/demande-de-devis`.
 - `/etre-rappele`.
@@ -20,7 +21,7 @@ Les 10 métiers retenus restent des données structurées et des sections édito
 - `/politique-de-confidentialite`.
 - `/404` — route technique rendue par Next.js.
 
-Une page ville ne pourra être réintroduite qu’avec des éléments réellement spécifiques et des réalisations vérifiées.
+Chaque page locale reprend au minimum une accroche, une indication de trajet et une spécificité communale fournies par le client. Les réalisations ne sont associées à une commune que lorsqu’elles sont confirmées dans les données de réalisations.
 
 ## Gabarits
 
